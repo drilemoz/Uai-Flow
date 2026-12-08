@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string-array name="icons">
+    <item>flow_phone</item>
+    <item>flow_messages</item>
+    <item>flow_contacts</item>
+    <item>flow_camera</item>
+    <item>flow_gallery</item>
+    <item>flow_browser</item>
+    <item>flow_email</item>
+    <item>flow_calendar</item>
+    <item>flow_clock</item>
+    <item>flow_maps</item>
+    <item>flow_weather</item>
+    <item>flow_music</item>
+    <item>flow_videos</item>
+    <item>flow_notes</item>
+    <item>flow_calculator</item>
+    <item>flow_files</item>
+    <item>flow_settings</item>
+    <item>flow_store</item>
+    <item>flow_security</item>
+    <item>flow_tools</item>
+    <item>flow_whatsapp</item>
+    <item>flow_telegram</item>
+    <item>flow_instagram</item>
+    <item>flow_facebook</item>
+    <item>flow_youtube</item>
+    <item>flow_tiktok</item>
+    <item>flow_gmail</item>
+    <item>flow_kwai</item>
+    <item>flow_clapper</item>
+    <item>flow_drive</item>
+    <item>flow_youtube_studio</item>
+    <item>flow_alstudio</item>
+    <item>flow_file_manager_plus</item>
+    <item>flow_gallery_go</item>
+    <item>flow_chatgpt</item>
+    <item>flow_github_manager</item>
+    <item>flow_flow</item>
+    <item>flow_shopee</item>
+    <item>flow_chrome</item>
+    <item>flow_uai_flow</item>
+  </string-array>
+</resources>

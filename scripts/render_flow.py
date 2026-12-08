@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Original ColorOS-inspired vectors, using Uai Glass masters as a reusable symbol library."""
+from pathlib import Path
+import json, io, re, math, xml.etree.ElementTree as ET
+import cairosvg
+from PIL import Image
+ROOT=Path(__file__).resolve().parents[1]; BASE=ROOT/'app/src/main'; OUT=BASE/'res/drawable-nodpi'; SVG=ROOT/'artwork/flow'
+WHITE='#ffffff'; DARK='#25303e'; SKY=('#75baff','#2879ec'); GREEN=('#8ce66b','#34bd41'); LIGHT=('#ffffff','#edf0f3'); BLACK=('#50535c','#282b34'); ORANGE=('#ffac66','#f8793b'); GOLD=('#ffe48b','#f5b72c'); PURPLE=('#a68cfc','#6651db')
+def rect(x,y,w,h,rx,fill):return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}"/>'
+def circle(x,y,r,fill):return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{fill}"/>'
+def path(d,fill):return f'<path d="{d}" fill="{fill}"/>'
+def stroke(d,col,w):return f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+def text(value,x,y,size,col,weight=600):return f'<text x="{x}" y="{y}" font-family="DejaVu Sans,sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="middle" fill="{col}">{value}</text>'
+# Local gradient fills, with no external highlight or rim.
+def lg(id,a,b):return f'<linearGradient id="{id}" x1="0%" y1="0%" x2="75%" y2="100%"><stop stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient>'
+DEFS=''.join([lg('cream','#fffdf0','#e3e8db'),lg('paper','#ffffff','#d5e7fb'),lg('ocean','#7dd9ff','#2474d9'),lg('sun','#ffeb8a','#ffc229'),lg('mount','#e1f6ff','#87b7f1'),lg('lens','#43526d','#151923'),lg('mint','#f7ffed','#b5ef99')])
+def source(key):
+ p=ROOT/'reference/svg'/('glass_'+key+'.svg'); xml=p.read_text(); m=re.search(r'<linearGradient id="bg".*?<stop stop-color="([^"]+)".*?<stop offset="1" stop-color="([^"]+)"',xml); assert m,key
+ match=re.search(r'<rect width="128" height="128" fill="url\(#glow\)"/>(.*)</g></svg>',xml,re.S); assert match,key
+ mark=match.group(1); return (m[1],m[2]),mark
+
+def inherited(key):
+ colors,mark=source(key)
+ # Make base gradient less severe without sacrificing brand colors.
+ def soften(a,b):
+  if not re.fullmatch(r'#[0-9a-fA-F]{6}',a) or not re.fullmatch(r'#[0-9a-fA-F]{6}',b):return a,b
+  a1=[int(a[i:i+2],16) for i in (1,3,5)]; b1=[int(b[i:i+2],16) for i in (1,3,5)]
+  mix=lambda x,y,t:'#'+''.join(f'{round(v*(1-t)+w*t):02x}' for v,w in zip(x,y))
+  return mix(a1,b1,.12),mix(b1,a1,.23)
+ return soften(*colors),mark
+
+def design(key):
+ if key.startswith('calendar_day_') or key=='calendar':
+  day=key.rsplit('_',1)[-1] if key!='calendar' else '31'
+  return LIGHT, text('AGENDA',64,38,13,'#e85f59',700)+text(day,64,91,58,'#26323e',500)
+ if key=='phone':
+  _,m=source(key);return GREEN,m.replace('#ffffff','url(#mint)')
+ if key=='messages':return GREEN,rect(31,34,61,49,13,'#9de782')+path('M29 42 Q29 29 42 29 H80 Q93 29 93 42 V67 Q93 80 80 80 H52 L35 91 V80 Q29 79 29 66Z','url(#mint)')+path('M68 82 H86 L99 91 V61 Q99 54 94 50 V67 Q94 81 80 82Z','#82cf64')
+ if key=='contacts':return GREEN,circle(64,44,19,'url(#mint)')+path('M29 94 Q29 69 64 69 Q99 69 99 94 Q99 100 92 100 H36 Q29 100 29 94Z','url(#mint)')
+ if key=='camera':return LIGHT,rect(20,25,88,78,23,'#262b35')+circle(64,64,32,'#515865')+circle(64,64,26,'#171c26')+circle(64,64,20,'url(#lens)')+circle(58,57,9,'#465574')+circle(55,53,4,'#8e8db9')+circle(94,39,3,'#d9dce0')
+ if key=='gallery':return SKY,circle(34,34,12,'url(#sun)')+path('M9 92 L57 61 Q65 54 73 63 L119 94 V119 H9Z','url(#mount)')+path('M9 92 L65 62 L119 94 V120 H9Z','#b7dbfa')+path('M64 62 L82 79 L119 94 V120 L66 98Z','#88b7ee')
+ if key=='browser':return LIGHT,circle(64,64,42,'url(#ocean)')+path('M29 91 Q14 72 40 44 Q68 13 99 35 Q108 45 98 59 L43 99 Q34 98 29 91Z','#7dc8f6')+path('M27 95 Q50 70 102 38 L106 43 Q80 72 32 103Z','#b9e8ff')
+ if key=='chrome':return LIGHT,circle(64,64,44,'#e6453b')+path('M64 64 L108 64 A44 44 0 0 1 42 102Z','#f6c442')+path('M64 64 L42 102 A44 44 0 0 1 25 44 L42 30Z','#35a95a')+circle(64,64,22,'#fff')+circle(64,64,18,'#4285e8')
+ if key=='weather':return SKY,circle(82,45,22,'url(#sun)')+path('M29 88 A19 19 0 0 1 30 50 A26 26 0 0 1 77 56 A17 17 0 1 1 90 88Z','url(#paper)')
+ if key=='notes':return GOLD,stroke('M25 40 H99 M25 59 H99 M25 78 H83 M25 97 H71','#e8aa2d',1.6)+path('M38 89 L46 70 L87 29 Q95 23 101 29 Q107 35 100 42 L58 83Z','url(#cream)')+path('M38 89 L43 76 L51 84Z','#bb7f2a')
+ if key=='files':return LIGHT,path('M24 43 Q24 34 34 34 H52 L64 44 H96 Q105 44 105 54 V95 H24Z','#559cf0')+rect(24,50,81,48,8,'url(#ocean)')+path('M29 49 H100 L96 44 H35Z','#a7d6fc')
+ if key=='settings':
+  gear=''.join(rect(58,18,12,19,2,'#d3d7df').replace('/>',f' transform="rotate({i*30} 64 64)"/>') for i in range(12))
+  return BLACK,gear+circle(64,64,39,'#d3d7df')+circle(64,64,28,'#424752')+circle(64,64,9,'#cbd0d9')+''.join(stroke('M64 55 L64 39','#cbd0d9',6).replace('/>',f' transform="rotate({i*120} 64 64)"/>') for i in range(3))
+ if key=='store':return GREEN,stroke('M36 34 Q64 58 92 34','url(#mint)',5)+''.join(circle(x,y,10,'url(#mint)') for x,y in [(51,65),(77,65),(51,90),(77,90)])
+ if key=='videos':return ORANGE,path('M45 34 Q39 31 39 39 V89 Q39 98 47 94 L94 69 Q101 64 94 59Z','url(#cream)')
+ if key=='music':return ('#ff8790','#e94a61'),path('M52 33 L94 25 V78 Q94 92 78 94 Q62 95 63 83 Q65 70 83 70 V45 L63 49 V89 Q63 102 48 104 Q33 106 33 94 Q34 80 52 80Z','url(#cream)')
+ if key=='email':return SKY,rect(22,36,84,58,11,'url(#paper)')+path('M22 43 L64 73 L106 43 L99 36 H29Z','#fff')+stroke('M23 85 L49 63 M105 85 L79 63','#a8c5e8',2)
+ if key=='calculator':
+  return BLACK,rect(27,23,74,24,6,'#858b94')+''.join(circle(x,y,10,'#f3a74a' if x==88 else '#b5bdc6') for y in [61,87,110] for x in [40,64,88])
+ if key=='uai_flow':return ('#8edcd4','#2188d5'),path('M24 74 C48 25 76 23 105 40 C79 38 60 57 51 84 C42 102 26 99 24 74Z','url(#paper)')+path('M23 84 C48 91 68 71 82 53 C99 35 110 44 105 64 C95 93 57 108 23 84Z','#a3f1df')
+ return inherited(key)
+
+def render(name):
+ key=name.removeprefix('flow_'); (a,b),mark=design(key)
+ # Soft rounded-square silhouette, reduced margin, no external stroke.
+ xml=f'<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128"><defs>{lg("bg",a,b)}{DEFS}<clipPath id="mask"><rect x="5" y="5" width="118" height="118" rx="27"/></clipPath></defs><g clip-path="url(#mask)"><rect x="5" y="5" width="118" height="118" rx="27" fill="url(#bg)"/>{mark}</g></svg>'
+ ET.fromstring(xml);(SVG/(name+'.svg')).write_text(xml+'\n')
+ raw=cairosvg.svg2png(bytestring=xml.encode(),output_width=1024,output_height=1024)
+ master=Image.open(io.BytesIO(raw)).convert('RGBA'); image=master.resize((512,512),Image.Resampling.LANCZOS);alpha=master.getchannel('A').resize((512,512),Image.Resampling.BOX);image.putalpha(alpha);clean=Image.new('RGBA',image.size);clean.paste(image,mask=alpha.point(lambda x:255 if x else 0));clean.save(OUT/(name+'.png'))
+if __name__=='__main__':
+ entries=json.loads((BASE/'assets/catalog.json').read_text()); names=[e['drawable'] for e in entries]+[e['calendarPrefix']+str(d) for e in entries if e.get('calendarPrefix') for d in range(1,32)]
+ for name in names:render(name)
+ (OUT/'ic_launcher.png').write_bytes((OUT/'flow_uai_flow.png').read_bytes())
+ print(f'{len(names)} recursos renderizados')
