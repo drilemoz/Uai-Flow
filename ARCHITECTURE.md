@@ -18,3 +18,9 @@ Estado em 1.0.8: 385 ícones, 416 mestres e 370 associações. `scripts/flow_lum
 Estado em 1.0.9: 385 ícones, 416 mestres e 370 associações. `scripts/flow_luminous_round2.py` fornece 40 novos desenhos, integrados ao renderizador compartilhado. 80 ícones refinados acumulados.
 
 Estado em 1.0.10: 385 ícones, 416 mestres e 370 associações. `scripts/flow_luminous_round3.py` integra 40 composições financeiras e de mídia. 120 ícones refinados acumulados.
+
+Estado em 1.0.11: 385 ícones, 416 mestres e 370 associações. `scripts/flow_luminous_round4.py` adiciona 40 composições à cadeia do renderizador. 160 ícones revisados acumulados.
+
+Estado em 1.0.12: 385 ícones, 416 mestres e 370 associações. `scripts/flow_luminous_round5.py` adiciona 40 composições de jogos e serviços brasileiros à cadeia de renderização; 200 ícones revisados acumulados.
+
+Estado em 1.0.13: 385 ícones, 416 mestres e 370 associações. `scripts/flow_luminous_round6.py` adiciona 40 composições à cadeia de renderização; 240 ícones revisados acumulados.

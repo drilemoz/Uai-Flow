@@ -1,5 +1,21 @@
 # Histórico do Uai Flow
 
+## 1.0.13 (versionCode 14)
+- 40 composições vetoriais Luminous: Motorola, utilitários, navegadores, mídia e aplicativos do diagnóstico.
+- 240/385 revisados; 345 outros ícones, 31 datas, 370 associações, assinatura, atualizador e SDK 36 preservados.
+- Dimo e Podcasts incluídos no lugar de Business Suite e Meta AI, já revisados.
+- Validação estática; compilação Android e Lint pendentes.
+
+## 1.0.12 (versionCode 13)
+- 40 composições Luminous de jogos e serviços brasileiros. 36 novas e quatro símbolos herdados com acabamento renovado.
+- 200/385 revisados; 345 ícones, 31 datas, 370 associações, assinatura e SDK preservados.
+- Build Android e Lint pendentes.
+
+## 1.0.11 (versionCode 12)
+- 40 composições Luminous de produtividade, compras e serviços.
+- 160/385 ícones revisados acumulados. 345 ícones anteriores, 31 datas, 370 associações, SDK e assinatura preservados.
+- Testes estáticos de regressão e integridade; build Android e Lint pendentes.
+
 ## 1.0.10 (versionCode 11)
 - Terceira rodada Luminous: 40 ícones financeiros e de mídia, incluindo Nubank, Mercado Pago e Binance.
 - 120/385 ícones revisados acumulados; 345 recursos da versão anterior não modificados, 31 datas e 370 associações preservadas.

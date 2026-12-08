@@ -1,12 +1,21 @@
-# Uai Flow 1.0.10
+# Uai Flow 1.0.13
 
 Pacote de ícones independente da AL Sistemas, inspirado no ColorOS 16 (OPPO), com desenho vetorial próprio. Não é um produto oficial da OPPO. Base técnica: Uai Glass 1.0.23. Não altera a instalação do Glass.
 
-- Identificador: `alsistemas.uaiflow`; versionCode 11; minSdk 23; compileSdk/targetSdk 36; Java 17.
+- Identificador: `alsistemas.uaiflow`; versionCode 14; minSdk 23; compileSdk/targetSdk 36; Java 17.
 - 385 ícones no catálogo, 370 associações candidatas e 31 imagens adicionais para calendário dinâmico (5 componentes). O funcionamento das associações e da data depende do launcher.
 - PNG RGBA 512×512, produzido a partir de SVG em 1024×1024, sem contorno externo branco.
 - Catálogo pesquisável, seleção manual, diagnóstico de associações e central de atualizações com velocidade, progresso, cancelamento, nova tentativa, Wi-Fi e verificação de integridade e assinatura.
 - Chrome tem ícone dedicado; o navegador genérico usa desenho inspirado no navegador do ColorOS. A loja de apps usa a linguagem visual da loja ColorOS.
+
+## Rodada 1.0.13 — Luminous
+Sexta rodada: 40 novas composições vetoriais de Motorola, utilitários, navegadores, mídia e diagnóstico. 240/385 revisados. Business Suite e Meta AI já revisados foram substituídos por Dimo e Podcasts. 345 outros ícones, 31 datas e 370 associações preservados. Lista em `reference/round_1_0_13.json`.
+
+## Rodada 1.0.12 — Luminous
+Quinta rodada: 40 ícones de jogos e aplicativos brasileiros. 200/385 revisados; 36 composições novas e quatro símbolos de jogos herdados com novo acabamento (PUBG Mobile, Call of Duty Mobile, Clash Royale, Clash of Clans). 345 ícones anteriores, 31 datas e 370 associações preservados. Lista em `reference/round_1_0_12.json`.
+
+## Rodada 1.0.11 — Luminous
+Quarta rodada: 40 ícones de produtividade, ferramentas, compras e serviços, incluindo Obsidian. 160/385 recursos revisados; 345 ícones, 31 variantes do calendário e 370 associações preservados em relação à versão anterior. Pictogramas próprios; GitHub usa símbolo herdado com composição nova. Lista em `reference/round_1_0_11.json`.
 
 ## Rodada 1.0.10 — Luminous
 Terceira rodada: 40 ícones de bancos, pagamentos e mídia; 120/385 ícones revisados. Inclui Nubank, Mercado Pago e Binance; Dimo e Podcasts ficam para uma rodada posterior. Composições vetoriais próprias, com símbolos herdados em Paramount+ e Binance. Margens, associações e 31 datas preservadas. Lista em `reference/round_1_0_10.json`.

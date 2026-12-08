@@ -116,5 +116,40 @@ for name in phase3['redesigned']:
     art=masters[name].read_text()
     assert 'id="light"' in art and 'fill="url(#light)"' in art
     assert 'stroke="url(#rim)"' not in art
-assert "versionCode 11; versionName '1.0.10'" in gradle
+
 print('120 ícones revisados em três rodadas Luminous.')
+
+phase4=json.loads((root_dir/'reference/round_1_0_11.json').read_text())
+assert len(set(phase4['redesigned']))==40 and set(phase4['redesigned'])<=names
+assert not set(phase4['redesigned']) & (set(phase['redesigned'])|set(phase2['redesigned'])|set(phase3['redesigned']))
+for name in phase4['redesigned']:
+    art=masters[name].read_text()
+    assert 'id="light"' in art and 'fill="url(#light)"' in art
+    assert 'stroke="url(#rim)"' not in art
+
+print('160 ícones revisados em quatro rodadas Luminous.')
+
+phase5=json.loads((root_dir/'reference/round_1_0_12.json').read_text())
+prior=set().union(*(set(x['redesigned']) for x in (phase,phase2,phase3,phase4)))
+assert len(prior)==160
+assert len(set(phase5['redesigned']))==40 and set(phase5['redesigned'])<=names
+assert not set(phase5['redesigned']) & prior
+assert set(phase5['redesigned'])=={e['drawable'] for e in entries if e['category'] in ('Jogos e plataformas','Aplicativos brasileiros')}
+for name in phase5['redesigned']:
+    art=masters[name].read_text()
+    assert 'id="light"' in art and 'fill="url(#light)"' in art
+    assert 'stroke="url(#rim)"' not in art
+assert "versionCode 14; versionName '1.0.13'" in gradle
+print('200 ícones revisados em cinco rodadas Luminous.')
+
+phase6=json.loads((root_dir/'reference/round_1_0_13.json').read_text())
+prior |= set(phase5['redesigned'])
+assert len(prior)==200
+assert len(set(phase6['redesigned']))==40 and set(phase6['redesigned'])<=names
+assert not set(phase6['redesigned']) & prior
+assert set(phase6['redesigned']) == (set(json.loads((root_dir/'reference/round_1_0_5.json').read_text()))-prior)|{'flow_dimo','flow_podcasts'}
+for name in phase6['redesigned']:
+    art=masters[name].read_text()
+    assert 'id="light"' in art and 'fill="url(#light)"' in art
+    assert 'stroke="url(#rim)"' not in art
+print('240 ícones revisados em seis rodadas Luminous.')
