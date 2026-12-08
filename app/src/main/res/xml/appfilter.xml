@@ -339,4 +339,40 @@
   <item component="ComponentInfo{com.brave.browser/com.google.android.apps.chrome.Main}" drawable="flow_brave" />
   <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.ruby.Main}" drawable="flow_edge" />
   <item component="ComponentInfo{com.opera.browser/com.opera.Opera}" drawable="flow_opera" />
+  <item component="ComponentInfo{com.adobe.lrmobile/com.adobe.lrmobile.LrMobileActivity}" drawable="flow_lightroom" />
+  <item component="ComponentInfo{com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity}" drawable="flow_snapseed" />
+  <item component="ComponentInfo{com.niksoftware.snapseed/com.niksoftware.snapseed.MainActivity}" drawable="flow_snapseed" />
+  <item component="ComponentInfo{com.camerasideas.instashot/com.camerasideas.instashot.DummyActivity}" drawable="flow_inshot" />
+  <item component="ComponentInfo{com.nexstreaming.app.kinemasterfree/com.nextreaming.nexeditorui.MainActivity}" drawable="flow_kinemaster" />
+  <item component="ComponentInfo{com.google.android.inputmethod.latin/com.android.inputmethod.latin.setup.SetupActivity}" drawable="flow_gboard" />
+  <item component="ComponentInfo{com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity}" drawable="flow_aegis" />
+  <item component="ComponentInfo{org.fdroid.fdroid/org.fdroid.fdroid.views.main.MainActivity}" drawable="flow_fdroid" />
+  <item component="ComponentInfo{org.fdroid.fdroid/org.fdroid.fdroid.FDroid}" drawable="flow_fdroid" />
+  <item component="ComponentInfo{org.kde.kdeconnect_tp/org.kde.kdeconnect.UserInterface.MaterialActivity}" drawable="flow_kde_connect" />
+  <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity}" drawable="flow_samsung_internet" />
+  <item component="ComponentInfo{com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.MemoListActivity}" drawable="flow_samsung_notes" />
+  <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity}" drawable="flow_samsung_myfiles" />
+  <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.MainActivity}" drawable="flow_samsung_myfiles" />
+  <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.common.MainActivity}" drawable="flow_samsung_myfiles" />
+  <item component="ComponentInfo{com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity}" drawable="flow_samsung_gallery" />
+  <item component="ComponentInfo{com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryActivity}" drawable="flow_samsung_gallery" />
+  <item component="ComponentInfo{com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity}" drawable="flow_galaxy_store" />
+  <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity}" drawable="flow_samsung_health" />
+  <item component="ComponentInfo{com.samsung.android.app.watchmanager/com.samsung.android.app.watchmanager.setupwizard.SetupWizardWelcomeActivity}" drawable="flow_galaxy_wearable" />
+  <item component="ComponentInfo{com.strava/com.strava.SplashActivity}" drawable="flow_strava" />
+  <item component="ComponentInfo{de.komoot.android/de.komoot.android.app.InspirationActivity}" drawable="flow_komoot" />
+  <item component="ComponentInfo{net.osmand/net.osmand.plus.activities.MapActivity}" drawable="flow_osmand" />
+  <item component="ComponentInfo{net.osmand.plus/net.osmand.plus.activities.MapActivity}" drawable="flow_osmand" />
+  <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity}" drawable="flow_smartthings" />
+  <item component="ComponentInfo{com.sec.android.easyMover/com.sec.android.easyMover.DistributionActivity}" drawable="flow_smart_switch" />
+  <item component="ComponentInfo{com.samsung.android.soundassistant/com.sec.android.soundassistant.activities.MainActivity}" drawable="flow_sound_assistant" />
+  <item component="ComponentInfo{com.xiaomi.smarthome/com.xiaomi.smarthome.SmartHomeMainActivity}" drawable="flow_xiaomi_home" />
+  <item component="ComponentInfo{com.miui.securitycenter/com.miui.securitycenter.MainActivity}" drawable="flow_mi_security" />
+  <item component="ComponentInfo{com.miui.securitycenter/com.miui.securityscan.MainActivity}" drawable="flow_mi_security" />
+  <item component="ComponentInfo{com.xiaomi.scanner/com.xiaomi.scanner.app.ScanActivity}" drawable="flow_mi_scanner" />
+  <item component="ComponentInfo{com.xiaomi.mipicks/com.xiaomi.market.ui.MarketTabActivity}" drawable="flow_getapps" />
+  <item component="ComponentInfo{de.rwth_aachen.phyphox/de.rwth_aachen.phyphox.ExperimentList.ExperimentListActivity}" drawable="flow_phyphox" />
+  <item component="ComponentInfo{io.homeassistant.companion.android/io.homeassistant.companion.android.launch.LaunchActivity}" drawable="flow_home_assistant" />
+  <item component="ComponentInfo{io.homeassistant.companion.android.minimal/io.homeassistant.companion.android.launch.LaunchActivity}" drawable="flow_home_assistant" />
+  <item component="ComponentInfo{com.foxdebug.acode/com.foxdebug.acode.MainActivity}" drawable="flow_acode" />
 </resources>

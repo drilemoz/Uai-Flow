@@ -82,3 +82,20 @@ assert len(fixture['pending'])==37
 assert all(component_map.get(x['component'])==x['drawable'] for x in fixture['pending'])
 assert len({x['component'] for x in fixture['pending']})==37
 print('37/37 componentes pendentes do diagnóstico associados exatamente.')
+
+# Biblioteca de referência completamente convertida.
+reference_entries=json.loads((root_dir/'reference/glass_catalog.json').read_text())
+reference_names={e['drawable'].replace('glass_', 'flow_', 1) for e in reference_entries}
+assert reference_names <= names
+assert len(names-reference_names)>=12
+print(f'{len(reference_names)}/{len(reference_entries)} referências Glass convertidas; {len(names-reference_names)} ícones adicionais no Flow.')
+
+# Fase de diferenciação Luminous: verificar recursos, dimensões e referências.
+phase=json.loads((root_dir/'reference/round_1_0_8.json').read_text())
+assert len(set(phase['redesigned']))==40 and set(phase['redesigned'])<=names
+for name in phase['redesigned']+[f'flow_calendar_day_{day}' for day in range(1,32)]:
+    art=masters[name].read_text()
+    assert 'id="light"' in art and 'fill="url(#light)"' in art
+    assert 'stroke="url(#rim)"' not in art
+assert '>31</text>' not in masters['flow_calendar'].read_text()
+print('40 ícones Luminous + 31 datas; calendário estático sem dia fixo.')

@@ -1,21 +1,24 @@
-# Uai Flow 1.0.5
+# Uai Flow 1.0.8
 
 Pacote de ícones independente da AL Sistemas, inspirado no ColorOS 16 (OPPO), com desenho vetorial próprio. Não é um produto oficial da OPPO. Base técnica: Uai Glass 1.0.23. Não altera a instalação do Glass.
 
-- Identificador: `alsistemas.uaiflow`; versionCode 6; minSdk 23; compileSdk/targetSdk 36; Java 17.
-- 240 ícones no catálogo, 334 associações candidatas e 31 imagens adicionais para calendário dinâmico (5 componentes). O funcionamento das associações e da data depende do launcher.
+- Identificador: `alsistemas.uaiflow`; versionCode 9; minSdk 23; compileSdk/targetSdk 36; Java 17.
+- 385 ícones no catálogo, 370 associações candidatas e 31 imagens adicionais para calendário dinâmico (5 componentes). O funcionamento das associações e da data depende do launcher.
 - PNG RGBA 512×512, produzido a partir de SVG em 1024×1024, sem contorno externo branco.
 - Catálogo pesquisável, seleção manual, diagnóstico de associações e central de atualizações com velocidade, progresso, cancelamento, nova tentativa, Wi-Fi e verificação de integridade e assinatura.
 - Chrome tem ícone dedicado; o navegador genérico usa desenho inspirado no navegador do ColorOS. A loja de apps usa a linguagem visual da loja ColorOS.
 
-## Rodada 1.0.5
-40 novos ícones: 25 conversões destinadas ao diagnóstico, 10 desenhos inéditos e cinco conversões adicionais (SwiftKey, Firefox, Brave, Edge e Opera). Foram adicionados 37 componentes exatos do diagnóstico local, incluindo Magalu e PicPay, que já tinham artes. Os 200 ícones anteriores e as 31 datas permanecem intactos. Cobertura esperada do diagnóstico informado: 115 de 115; confirmar no aparelho. A biblioteca original continua com 373 ícones; a meta de 373 ícones ativos é mantida, mas 10 dos ativos são inéditos em relação à biblioteca.
+## Rodada 1.0.8 — Luminous
+Primeira fase de diferenciação do Glass: 40 ícones prioritários e 31 variantes do calendário. Novo módulo `scripts/flow_luminous.py`, com formas e composição próprias, luz interna e profundidade por camadas. TikTok e ChatGPT mantêm símbolos herdados por reconhecimento, com composição nova. Margens de 20 px e resolução de 512 px preservadas. Fallback estático do calendário sem número fixo; data real depende de suporte do launcher. Catálogo, associações, identidade Android, atualizador e workflows preservados. Lista em `reference/round_1_0_8.json`. Referência estética, sem pretensão de réplica exata: https://www.oppo.com/in/coloros16/.
+
+## Rodada 1.0.7
+Conversão dos 105 ícones restantes do Glass. Todos os 373 mestres de catálogo têm equivalente Flow, além de 12 exclusivos. 16 associações candidatas herdadas para 13 ícones, sem colisões; 92 novos ícones para seleção manual. Os 280 recursos anteriores e as 31 datas permanecem intactos. Próxima fase: identidade visual mais distinta do Glass. Lista completa em reference/round_1_0_7.json.
 
 ## Compilar e publicar
 Crie um repositório público separado, por exemplo `drilemoz/Uai-Flow`. Não envie este projeto ao repositório `drilemoz/icones` do Uai Glass. A origem de atualizações é definida pelo repositório real no GitHub Actions; fora dele, o padrão é `drilemoz/Uai-Flow`, configurável no aplicativo. Cadastre os quatro secrets de assinatura (veja RELEASE.md). O workflow Gerar APK compila, executa Lint, assina e publica um único APK na release, acompanhado de update.json. Gerar Release é uma alternativa manual na branch padrão. Não há distribuição de APK como artifact.
 
 ## Arte
-`artwork/flow/` contém 271 SVGs ativos. `reference/svg/` e `reference/glass_catalog.json` preservam os 373 ícones e 31 datas do Glass para futuras conversões, sem incluir os recursos antigos no APK. `scripts/render_flow.py` produz as artes ativas com desenhos próprios e reaproveitamento de pictogramas. Dependências locais: Python 3, CairoSVG, Pillow e fonte DejaVu Sans. Execute `python scripts/render_flow.py` e `python scripts/validate.py`. O CI não precisa renderizar, pois os PNGs já estão no projeto.
+`artwork/flow/` contém 416 SVGs ativos. `reference/svg/` e `reference/glass_catalog.json` preservam os 373 ícones e 31 datas do Glass como referência para revisão visual, sem incluir os recursos antigos no APK. `scripts/render_flow.py` produz as artes ativas com desenhos próprios e reaproveitamento de pictogramas. Dependências locais: Python 3, CairoSVG, Pillow e fonte DejaVu Sans. Execute `python scripts/render_flow.py` e `python scripts/validate.py`. O CI não precisa renderizar, pois os PNGs já estão no projeto.
 
 Referência visual: https://www.oppo.com/in/coloros16/ (Luminous Design). Sem extração de firmware, sem assets oficiais da OPPO. A fidelidade é uma aproximação visual, não uma réplica pixel a pixel.
 

@@ -1,5 +1,22 @@
 # Histórico do Uai Flow
 
+## 1.0.8 (versionCode 9)
+- Diferenciação visual Luminous em 40 ícones prioritários e 31 datas; novo desenho do calendário estático sem data fixa.
+- 385 ícones e 370 associações candidatas preservados; 345 artes restantes não modificadas.
+- Novo módulo vetorial `scripts/flow_luminous.py`, gradientes internos e sombras de contato, sem contorno branco externo.
+- Identidade, assinatura, SDK 36 e atualizador preservados; compilação Android pendente.
+
+## 1.0.7 (versionCode 8)
+- Conversão dos 105 ícones restantes da biblioteca Glass. Catálogo: 385 ícones (373 referências + 12 exclusivos), 370 associações candidatas e 31 variantes de calendário.
+- 16 componentes herdados para 13 ícones, sem conflitos; 92 ícones novos para seleção manual.
+- Preservados os 280 ícones anteriores, 354 associações, identidade, assinatura, SDK 36 e publicação de APK único.
+- Próxima fase: diferenciação visual do Flow.
+
+## 1.0.6 (versionCode 7)
+- 40 conversões: Vivaldi, Claude, Perplexity, Microsoft Copilot, DeepSeek, Grok, Poe, Adobe Lightroom, Photoshop Express, Snapseed, InShot, VN Editor, KineMaster, Alight Motion, ibis Paint X, Proton Mail, Proton VPN, Gboard, Aegis Authenticator, F-Droid, Aurora Store, KDE Connect, LocalSend, CPU-Z, AIDA64, Device Info HW, Ampere, WiFi Analyzer, Network Analyzer, Speedtest, Fing, Tailscale, Syncthing, Samsung Internet, Samsung Notes, Samsung Meus Arquivos, Samsung Galeria, Galaxy Store, Samsung Health, Galaxy Wearable.
+- 280 ícones, 354 associações candidatas e 31 variantes de calendário. 15 novos ícones com componentes herdados; 25 para seleção manual.
+- Preservados os 240 ícones anteriores, diagnóstico, assinatura, SDK 36 e publicação.
+
 ## 1.0.5 (versionCode 6)
 - 40 novos ícones; 240 ativos, 334 associações, 31 variantes de calendário.
 - 37 componentes do diagnóstico local agora têm correspondência exata. Magalu e PicPay receberam aliases; Hello Feed, helloYOU e Moto Store têm recursos próprios.

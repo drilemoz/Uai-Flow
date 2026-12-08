@@ -11,4 +11,6 @@ Aplicativo Android nativo Java, derivado da versão Uai Glass 1.0.23. Namespace,
 - `scripts/validate.py`: consistência do catálogo, PNGs, XMLs, calendário, temas Android e biblioteca de referência.
 - `.github/workflows`: build com SDK 36 e publicação do APK único, sem artifact instalável. Scripts de assinatura e metadados usam nome e pacote Flow.
 
-Estado em 1.0.5: 240 ícones, 271 mestres Flow e 334 associações candidatas. O renderizador inclui dez pictogramas inéditos para o diagnóstico, sem alterar a biblioteca Glass. O arquivo `reference/diagnostic_1_0_4_pending.json` documenta os 37 componentes corrigidos e é utilizado no teste de regressão.
+Estado em 1.0.7: 385 ícones, 416 mestres Flow e 370 associações candidatas. Todos os 373 itens Glass possuem equivalente Flow; 12 recursos adicionais são exclusivos. O renderizador inclui dez pictogramas inéditos para o diagnóstico, sem alterar a biblioteca Glass. O arquivo `reference/diagnostic_1_0_4_pending.json` documenta os 37 componentes corrigidos e é utilizado no teste de regressão.
+
+Estado em 1.0.8: 385 ícones, 416 mestres e 370 associações. `scripts/flow_luminous.py` fornece desenhos prioritários e `render_flow.py` os integra mantendo os demais inalterados. Fallback estático do calendário não mostra uma data incorreta; as 31 variantes permanecem disponíveis. A seleção da data no Sentinela depende da implementação do launcher.

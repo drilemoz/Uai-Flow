@@ -1,6 +1,6 @@
 # Continuidade do Uai Flow
 
-- Base atual 1.0.5 (versionCode 6); próxima 1.0.6 (versionCode 7). Incremente ambos a cada nova entrega e atualize documentação.
+- Base atual 1.0.8 (versionCode 9); próxima 1.0.9 (versionCode 10). Incremente ambos a cada nova entrega e atualize documentação.
 - Preserve `alsistemas.uaiflow`, SDK 36, minSdk 23 e chave de assinatura permanente. Não use o repositório do Uai Glass.
 - Mantenha a estética ColorOS 16 com desenhos próprios, gradientes suaves, símbolos nítidos, cantos arredondados, sem halo branco externo. Não use recortes de imagens ou firmware.
 - Reaproveite `reference/glass_catalog.json` e `reference/svg/` para converter novas artes, evitando duplicatas. Adicione ao catálogo ativo somente os ícones efetivamente convertidos. Associações candidatas devem ser confirmadas por diagnóstico real; seleção manual quando não houver componente comprovado.
@@ -8,3 +8,7 @@
 - Entregue ZIP completo, prévia e pendências. Não inclua secrets, keystore ou APK debug.
 
 - O diagnóstico de 1.0.4 está registrado em `reference/diagnostic_1_0_4_pending.json`; mantenha a regressão dos 37 componentes corrigidos. 10 pictogramas próprios adicionais não dependem da biblioteca Glass.
+
+- Biblioteca Glass integralmente convertida: 373 referências + 12 ícones exclusivos (385 ativos). Próxima fase: diferenciar visualmente o Flow sem mudar associações, identidade ou assinatura.
+
+- Fase Luminous: 40/385 ícones revisados e 31 variantes da agenda. Use `scripts/flow_luminous.py` para novos desenhos; não volte a usar contorno externo. Próxima rodada: Google, comunicação e AL Sistemas. Preserve margens e dimensões.

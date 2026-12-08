@@ -1,0 +1,661 @@
+[
+  {
+    "drawable": "flow_strava",
+    "label": "Strava",
+    "category": "Viagem e atividades ao ar livre",
+    "components": [
+      "com.strava/com.strava.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_komoot",
+    "label": "Komoot",
+    "category": "Viagem e atividades ao ar livre",
+    "components": [
+      "de.komoot.android/de.komoot.android.app.InspirationActivity"
+    ]
+  },
+  {
+    "drawable": "flow_wikiloc",
+    "label": "Wikiloc",
+    "category": "Viagem e atividades ao ar livre",
+    "components": []
+  },
+  {
+    "drawable": "flow_osmand",
+    "label": "OsmAnd",
+    "category": "Viagem e atividades ao ar livre",
+    "components": [
+      "net.osmand/net.osmand.plus.activities.MapActivity",
+      "net.osmand.plus/net.osmand.plus.activities.MapActivity"
+    ]
+  },
+  {
+    "drawable": "flow_organic_maps",
+    "label": "Organic Maps",
+    "category": "Viagem e atividades ao ar livre",
+    "components": []
+  },
+  {
+    "drawable": "flow_alltrails",
+    "label": "AllTrails",
+    "category": "Viagem e atividades ao ar livre",
+    "components": []
+  },
+  {
+    "drawable": "flow_windy",
+    "label": "Windy",
+    "category": "Viagem e atividades ao ar livre",
+    "components": []
+  },
+  {
+    "drawable": "flow_smartthings",
+    "label": "SmartThings",
+    "category": "Samsung",
+    "components": [
+      "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_smart_switch",
+    "label": "Samsung Smart Switch",
+    "category": "Samsung",
+    "components": [
+      "com.sec.android.easyMover/com.sec.android.easyMover.DistributionActivity"
+    ]
+  },
+  {
+    "drawable": "flow_sound_assistant",
+    "label": "Sound Assistant",
+    "category": "Samsung",
+    "components": [
+      "com.samsung.android.soundassistant/com.sec.android.soundassistant.activities.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_xiaomi_home",
+    "label": "Xiaomi Home",
+    "category": "Xiaomi",
+    "components": [
+      "com.xiaomi.smarthome/com.xiaomi.smarthome.SmartHomeMainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_mi_security",
+    "label": "Xiaomi Segurança",
+    "category": "Xiaomi",
+    "components": [
+      "com.miui.securitycenter/com.miui.securitycenter.MainActivity",
+      "com.miui.securitycenter/com.miui.securityscan.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_mi_scanner",
+    "label": "Xiaomi Scanner",
+    "category": "Xiaomi",
+    "components": [
+      "com.xiaomi.scanner/com.xiaomi.scanner.app.ScanActivity"
+    ]
+  },
+  {
+    "drawable": "flow_getapps",
+    "label": "Xiaomi GetApps",
+    "category": "Xiaomi",
+    "components": [
+      "com.xiaomi.mipicks/com.xiaomi.market.ui.MarketTabActivity"
+    ]
+  },
+  {
+    "drawable": "flow_mi_themes",
+    "label": "Xiaomi Temas",
+    "category": "Xiaomi",
+    "components": []
+  },
+  {
+    "drawable": "flow_mi_remote",
+    "label": "Mi Remote",
+    "category": "Xiaomi",
+    "components": []
+  },
+  {
+    "drawable": "flow_victronconnect",
+    "label": "VictronConnect",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "flow_victron_vrm",
+    "label": "Victron VRM",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "flow_fusionsolar",
+    "label": "FusionSolar",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "flow_solaredge",
+    "label": "SolarEdge Monitoring",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "flow_sems_portal",
+    "label": "SEMS Portal",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "flow_shinephone",
+    "label": "ShinePhone",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "flow_solarman_smart",
+    "label": "SOLARMAN Smart",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "flow_pv_master",
+    "label": "PV Master",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "flow_pvoutput",
+    "label": "PVOutput",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "flow_electrodoc",
+    "label": "Electrodoc",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "flow_everycircuit",
+    "label": "EveryCircuit",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "flow_arduino_iot",
+    "label": "Arduino IoT Cloud",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "flow_nrf_connect",
+    "label": "nRF Connect",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "flow_serial_bluetooth",
+    "label": "Serial Bluetooth Terminal",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "flow_phyphox",
+    "label": "phyphox",
+    "category": "Eletrônica e ciência",
+    "components": [
+      "de.rwth_aachen.phyphox/de.rwth_aachen.phyphox.ExperimentList.ExperimentListActivity"
+    ]
+  },
+  {
+    "drawable": "flow_science_journal",
+    "label": "Arduino Science Journal",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "flow_tuya_smart",
+    "label": "Tuya Smart",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "flow_smart_life",
+    "label": "Smart Life",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "flow_alexa",
+    "label": "Amazon Alexa",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "flow_home_assistant",
+    "label": "Home Assistant",
+    "category": "Casa inteligente",
+    "components": [
+      "io.homeassistant.companion.android/io.homeassistant.companion.android.launch.LaunchActivity",
+      "io.homeassistant.companion.android.minimal/io.homeassistant.companion.android.launch.LaunchActivity"
+    ]
+  },
+  {
+    "drawable": "flow_ewelink",
+    "label": "eWeLink",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "flow_tapo",
+    "label": "TP-Link Tapo",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "flow_kasa",
+    "label": "Kasa Smart",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "flow_philips_hue",
+    "label": "Philips Hue",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "flow_meu_tim",
+    "label": "Meu TIM",
+    "category": "Telecomunicações",
+    "components": []
+  },
+  {
+    "drawable": "flow_minha_claro",
+    "label": "Minha Claro",
+    "category": "Telecomunicações",
+    "components": []
+  },
+  {
+    "drawable": "flow_opensignal",
+    "label": "Opensignal",
+    "category": "Telecomunicações",
+    "components": []
+  },
+  {
+    "drawable": "flow_acode",
+    "label": "Acode",
+    "category": "Desenvolvimento",
+    "components": [
+      "com.foxdebug.acode/com.foxdebug.acode.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_pydroid",
+    "label": "Pydroid 3",
+    "category": "Desenvolvimento",
+    "components": []
+  },
+  {
+    "drawable": "flow_juicessh",
+    "label": "JuiceSSH",
+    "category": "Desenvolvimento",
+    "components": []
+  },
+  {
+    "drawable": "flow_moovit",
+    "label": "Moovit",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_citymapper",
+    "label": "Citymapper",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_blablacar",
+    "label": "BlaBlaCar",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_buser",
+    "label": "Buser",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_clickbus",
+    "label": "ClickBus",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_latam",
+    "label": "LATAM Airlines",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_gol",
+    "label": "GOL",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_azul",
+    "label": "Azul Linhas Aéreas",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_flightradar24",
+    "label": "Flightradar24",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_skyscanner",
+    "label": "Skyscanner",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_kayak",
+    "label": "KAYAK",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_tripadvisor",
+    "label": "Tripadvisor",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_rome2rio",
+    "label": "Rome2Rio",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_omio",
+    "label": "Omio",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_rail_planner",
+    "label": "Rail Planner",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "flow_weather_channel",
+    "label": "The Weather Channel",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "flow_accuweather",
+    "label": "AccuWeather",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "flow_weather_underground",
+    "label": "Weather Underground",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "flow_ventusky",
+    "label": "Ventusky",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "flow_windguru",
+    "label": "Windguru",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "flow_meteoblue",
+    "label": "meteoblue",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "flow_rainviewer",
+    "label": "RainViewer",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "flow_gaia_gps",
+    "label": "Gaia GPS",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "flow_locus_map",
+    "label": "Locus Map",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "flow_mapy",
+    "label": "Mapy.com",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "flow_geocaching",
+    "label": "Geocaching",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "flow_relive",
+    "label": "Relive",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "flow_ride_with_gps",
+    "label": "Ride with GPS",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "flow_trailforks",
+    "label": "Trailforks",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "flow_peakfinder",
+    "label": "PeakFinder",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "flow_duolingo",
+    "label": "Duolingo",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_babbel",
+    "label": "Babbel",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_busuu",
+    "label": "Busuu",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_memrise",
+    "label": "Memrise",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_khan_academy",
+    "label": "Khan Academy",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_coursera",
+    "label": "Coursera",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_udemy",
+    "label": "Udemy",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_edx",
+    "label": "edX",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_quizlet",
+    "label": "Quizlet",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_anki",
+    "label": "AnkiDroid",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_kindle",
+    "label": "Kindle",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_kobo",
+    "label": "Kobo Books",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_wattpad",
+    "label": "Wattpad",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_audible",
+    "label": "Audible",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_goodreads",
+    "label": "Goodreads",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "flow_myfitnesspal",
+    "label": "MyFitnessPal",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "flow_yazio",
+    "label": "YAZIO",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "flow_fatsecret",
+    "label": "FatSecret",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "flow_fitbit",
+    "label": "Fitbit",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "flow_garmin_connect",
+    "label": "Garmin Connect",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "flow_zepp",
+    "label": "Zepp",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "flow_headspace",
+    "label": "Headspace",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "flow_calm",
+    "label": "Calm",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "flow_sleep_cycle",
+    "label": "Sleep Cycle",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "flow_ticktick",
+    "label": "TickTick",
+    "category": "Produtividade e arquivos",
+    "components": []
+  },
+  {
+    "drawable": "flow_anydo",
+    "label": "Any.do",
+    "category": "Produtividade e arquivos",
+    "components": []
+  },
+  {
+    "drawable": "flow_dropbox",
+    "label": "Dropbox",
+    "category": "Produtividade e arquivos",
+    "components": []
+  },
+  {
+    "drawable": "flow_mega",
+    "label": "MEGA",
+    "category": "Produtividade e arquivos",
+    "components": []
+  },
+  {
+    "drawable": "flow_pcloud",
+    "label": "pCloud",
+    "category": "Produtividade e arquivos",
+    "components": []
+  }
+]
