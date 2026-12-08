@@ -1,6 +1,6 @@
 # Continuidade do Uai Flow
 
-- Base atual 1.0.13 (versionCode 14); próxima 1.0.14 (versionCode 15). Incremente ambos a cada nova entrega e atualize documentação.
+- Base atual 1.0.17 (versionCode 18); próxima 1.0.18 (versionCode 19). Incremente ambos a cada nova entrega e atualize documentação.
 - Preserve `alsistemas.uaiflow`, SDK 36, minSdk 23 e chave de assinatura permanente. Não use o repositório do Uai Glass.
 - Mantenha a estética ColorOS 16 com desenhos próprios, gradientes suaves, símbolos nítidos, cantos arredondados, sem halo branco externo. Não use recortes de imagens ou firmware.
 - Reaproveite `reference/glass_catalog.json` e `reference/svg/` para converter novas artes, evitando duplicatas. Adicione ao catálogo ativo somente os ícones efetivamente convertidos. Associações candidatas devem ser confirmadas por diagnóstico real; seleção manual quando não houver componente comprovado.
@@ -11,4 +11,4 @@
 
 - Biblioteca Glass integralmente convertida: 373 referências + 12 ícones exclusivos (385 ativos). Próxima fase: diferenciar visualmente o Flow sem mudar associações, identidade ou assinatura.
 
-- Fase Luminous: 240/385 ícones revisados e 31 variantes da agenda. Use `scripts/flow_luminous.py` para novos desenhos; não volte a usar contorno externo. Próxima rodada: IA, edição, utilitários Android e fabricantes (40 ícones ainda não revisados). Dimo e Podcasts revisados. Preserve margens e dimensões.
+- Fase Luminous: 385/385 ícones revisados e 31 variantes da agenda. Use `scripts/render_flow.py` e os módulos Luminous; não volte a usar contorno externo. Fase concluída; priorize validação no aparelho e correções de qualidade ou associações conforme diagnóstico. ChatGPT recebeu símbolo exclusivo (balão com estrela) em 1.0.16, sem dupla contagem. Preserve margens e dimensões.

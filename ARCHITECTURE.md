@@ -24,3 +24,11 @@ Estado em 1.0.11: 385 ícones, 416 mestres e 370 associações. `scripts/flow_lu
 Estado em 1.0.12: 385 ícones, 416 mestres e 370 associações. `scripts/flow_luminous_round5.py` adiciona 40 composições de jogos e serviços brasileiros à cadeia de renderização; 200 ícones revisados acumulados.
 
 Estado em 1.0.13: 385 ícones, 416 mestres e 370 associações. `scripts/flow_luminous_round6.py` adiciona 40 composições à cadeia de renderização; 240 ícones revisados acumulados.
+
+Estado em 1.0.14: 385 ícones, 416 mestres e 370 associações. `scripts/flow_luminous_round7.py` adiciona 40 composições à cadeia de renderização; 280 ícones revisados acumulados.
+
+Estado em 1.0.15: 385 ícones, 416 mestres e 370 associações. `scripts/flow_luminous_round8.py` integra 40 composições; 320 ícones revisados acumulados.
+
+Estado em 1.0.16: 385 ícones, 416 mestres, 370 associações. `scripts/flow_luminous_round9.py` integra 40 novas composições e revisita ChatGPT; 360 ícones distintos revisados. O novo módulo tem prioridade no renderizador para substituir o antigo pictograma ChatGPT.
+
+Estado em 1.0.17: 385 ícones, 416 mestres, 370 associações. `scripts/flow_luminous_round10.py` integra 25 composições finais. 385/385 ícones distintos revisados; ChatGPT da 1.0.16 preservado.

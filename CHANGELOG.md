@@ -1,5 +1,26 @@
 # Histórico do Uai Flow
 
+## 1.0.17 (versionCode 18)
+- 25 novas composições vetoriais de educação, leitura, saúde, bem-estar, produtividade e nuvem.
+- 385/385 ícones distintos revisados; 360 outros ícones, 31 datas, 370 associações e assinatura preservados.
+- Fase Luminous concluída; compilação Android, Lint e testes no launcher pendentes.
+
+## 1.0.16 (versionCode 17)
+- 40 ícones inéditos na revisão Luminous, mais o ChatGPT revisitado com pictograma próprio de balão e estrela.
+- 360/385 revisados; 344 outros ícones, 31 datas e 370 associações preservados.
+- Assinatura, atualizador e SDK 36 intactos.
+- Compilação Android e testes no launcher pendentes.
+
+## 1.0.15 (versionCode 16)
+- 40 composições Luminous de fabricantes, energia solar, eletrônica, automação, telecomunicações, desenvolvimento e Strava.
+- 320/385 revisados; 345 outros ícones, 31 datas, 370 associações e assinatura preservados.
+- Validação estática; compilação Android e Lint pendentes.
+
+## 1.0.14 (versionCode 15)
+- 40 composições vetoriais Luminous de IA, edição, utilitários e Samsung.
+- 280/385 revisados; 345 outros ícones, 31 datas e 370 associações preservados.
+- Validação estática; compilação Android e Lint pendentes.
+
 ## 1.0.13 (versionCode 14)
 - 40 composições vetoriais Luminous: Motorola, utilitários, navegadores, mídia e aplicativos do diagnóstico.
 - 240/385 revisados; 345 outros ícones, 31 datas, 370 associações, assinatura, atualizador e SDK 36 preservados.

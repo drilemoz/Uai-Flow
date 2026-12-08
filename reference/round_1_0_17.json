@@ -1,0 +1,31 @@
+{
+  "version": "1.0.17",
+  "redesigned": [
+    "flow_khan_academy",
+    "flow_coursera",
+    "flow_udemy",
+    "flow_edx",
+    "flow_quizlet",
+    "flow_anki",
+    "flow_kindle",
+    "flow_kobo",
+    "flow_wattpad",
+    "flow_audible",
+    "flow_goodreads",
+    "flow_myfitnesspal",
+    "flow_yazio",
+    "flow_fatsecret",
+    "flow_fitbit",
+    "flow_garmin_connect",
+    "flow_zepp",
+    "flow_headspace",
+    "flow_calm",
+    "flow_sleep_cycle",
+    "flow_ticktick",
+    "flow_anydo",
+    "flow_dropbox",
+    "flow_mega",
+    "flow_pcloud"
+  ],
+  "style": "Final Luminous round: education, reading, wellness, productivity and cloud storage"
+}

@@ -139,7 +139,7 @@ for name in phase5['redesigned']:
     art=masters[name].read_text()
     assert 'id="light"' in art and 'fill="url(#light)"' in art
     assert 'stroke="url(#rim)"' not in art
-assert "versionCode 14; versionName '1.0.13'" in gradle
+assert "versionCode 18; versionName '1.0.17'" in gradle
 print('200 ícones revisados em cinco rodadas Luminous.')
 
 phase6=json.loads((root_dir/'reference/round_1_0_13.json').read_text())
@@ -153,3 +153,46 @@ for name in phase6['redesigned']:
     assert 'id="light"' in art and 'fill="url(#light)"' in art
     assert 'stroke="url(#rim)"' not in art
 print('240 ícones revisados em seis rodadas Luminous.')
+
+phase7=json.loads((root_dir/'reference/round_1_0_14.json').read_text())
+prior |= set(phase6['redesigned'])
+assert len(prior)==240
+new=set(phase7['redesigned'])
+assert len(new)==40 and new<=names and not new & prior
+assert new==set(json.loads((root_dir/'reference/round_1_0_6.json').read_text()))
+for name in new:
+    art=masters[name].read_text()
+    assert 'id="light"' in art and 'fill="url(#light)"' in art
+    assert 'stroke="url(#rim)"' not in art
+print('280 ícones revisados em sete rodadas Luminous.')
+
+phase8=json.loads((root_dir/'reference/round_1_0_15.json').read_text())
+prior |= set(phase7['redesigned'])
+new=set(phase8['redesigned'])
+assert len(prior)==280 and len(new)==40 and new<=names and not new & prior
+for name in new:
+    art=masters[name].read_text()
+    assert 'id="light"' in art and 'fill="url(#light)"' in art
+    assert 'stroke="url(#rim)"' not in art
+print('320 ícones revisados em oito rodadas Luminous.')
+
+phase9=json.loads((root_dir/'reference/round_1_0_16.json').read_text())
+prior |= set(phase8['redesigned'])
+new=set(phase9['redesigned'])
+assert len(prior)==320 and len(new)==40 and new<=names and not new & prior
+assert phase9['revisited']==['flow_chatgpt'] and 'flow_chatgpt' in prior
+for name in new|set(phase9['revisited']):
+    art=masters[name].read_text()
+    assert 'id="light"' in art and 'fill="url(#light)"' in art
+    assert 'stroke="url(#rim)"' not in art
+print('360 ícones revisados em nove rodadas Luminous; ChatGPT revisitado sem dupla contagem.')
+
+phase10=json.loads((root_dir/'reference/round_1_0_17.json').read_text())
+prior |= set(phase9['redesigned'])
+new=set(phase10['redesigned'])
+assert len(prior)==360 and len(new)==25 and not new & prior and prior|new==names
+for name in new:
+    art=masters[name].read_text()
+    assert 'id="light"' in art and 'fill="url(#light)"' in art
+    assert 'stroke="url(#rim)"' not in art
+print('385/385 ícones distintos revisados em dez rodadas Luminous.')
