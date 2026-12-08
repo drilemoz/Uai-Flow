@@ -1372,5 +1372,315 @@
     "components": [
       "com.waze/com.waze.FreeMapAppActivity"
     ]
+  },
+  {
+    "drawable": "flow_steam",
+    "label": "Steam",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_xbox",
+    "label": "Xbox",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.microsoft.xboxone.smartglass/com.microsoft.xboxone.smartglass.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_playstation",
+    "label": "PlayStation App",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.scee.psxandroid/com.scee.psxandroid.activity.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_epic_games",
+    "label": "Epic Games",
+    "category": "Jogos e plataformas",
+    "components": []
+  },
+  {
+    "drawable": "flow_roblox",
+    "label": "Roblox",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.roblox.client/com.roblox.client.ActivityProtocolLaunch"
+    ]
+  },
+  {
+    "drawable": "flow_minecraft",
+    "label": "Minecraft",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.mojang.minecraftpe/com.mojang.minecraftpe.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_fc_mobile",
+    "label": "EA SPORTS FC Mobile",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.ea.gp.fifamobile/com.ea.gp.fifamobile.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_efootball",
+    "label": "eFootball",
+    "category": "Jogos e plataformas",
+    "components": [
+      "jp.konami.pesam/jp.konami.pesam.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_free_fire",
+    "label": "Free Fire",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.dts.freefireth/com.dts.freefireth.FFMainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_free_fire_max",
+    "label": "Free Fire MAX",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.dts.freefiremax/com.dts.freefiremax.FFMainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_pubg_mobile",
+    "label": "PUBG MOBILE",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.tencent.ig/com.epicgames.ue4.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_cod_mobile",
+    "label": "Call of Duty Mobile",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.activision.callofduty.shooter/com.tencent.tmgp.cod.CODMainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_clash_royale",
+    "label": "Clash Royale",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.supercell.clashroyale/com.supercell.clashroyale.GameApp"
+    ]
+  },
+  {
+    "drawable": "flow_clash_of_clans",
+    "label": "Clash of Clans",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.supercell.clashofclans/com.supercell.clashofclans.GameApp"
+    ]
+  },
+  {
+    "drawable": "flow_brawl_stars",
+    "label": "Brawl Stars",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.supercell.brawlstars/com.supercell.brawlstars.GameApp"
+    ]
+  },
+  {
+    "drawable": "flow_subway_surfers",
+    "label": "Subway Surfers",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.kiloo.subwaysurf/com.unity3d.player.UnityPlayerActivity"
+    ]
+  },
+  {
+    "drawable": "flow_candy_crush",
+    "label": "Candy Crush Saga",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.king.candycrushsaga/com.king.candycrushsaga.CandyCrushSagaActivity"
+    ]
+  },
+  {
+    "drawable": "flow_asphalt_legends",
+    "label": "Asphalt Legends",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.gameloft.android.ANMP.GloftA9HM/com.gameloft.android.ANMP.GloftA9HM.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_ppsspp",
+    "label": "PPSSPP",
+    "category": "Jogos e plataformas",
+    "components": [
+      "org.ppsspp.ppsspp/org.ppsspp.ppsspp.PpssppActivity"
+    ]
+  },
+  {
+    "drawable": "flow_retroarch",
+    "label": "RetroArch",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.retroarch/com.retroarch.browser.mainmenu.MainMenuActivity"
+    ]
+  },
+  {
+    "drawable": "flow_govbr",
+    "label": "gov.br",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.meugovbr/br.gov.meugovbr.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_meu_inss",
+    "label": "Meu INSS",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.dataprev.meuinss/br.gov.dataprev.meuinss.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_ctps_digital",
+    "label": "Carteira de Trabalho Digital",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.dataprev.carteiradigital/br.gov.dataprev.carteiradigital.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_sus_digital",
+    "label": "Meu SUS Digital",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.datasus.cnsdigital/br.gov.datasus.cnsdigital.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_receita_federal",
+    "label": "Receita Federal",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.economia.receita.rfb/br.gov.economia.receita.rfb.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_cnh_brasil",
+    "label": "CNH do Brasil",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.serpro.cnhe/br.gov.serpro.cnhe.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_etitulo",
+    "label": "e-Título",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.jus.tse.eleitoral.etitulo/br.jus.tse.eleitoral.etitulo.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_bolsa_familia",
+    "label": "Bolsa Família",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.caixa.bolsafamilia/br.gov.caixa.bolsafamilia.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_cadunico",
+    "label": "Cadastro Único",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.dataprev.meucadunico/br.gov.dataprev.meucadunico.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_fgts",
+    "label": "FGTS",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.caixa.fgts.trabalhador/br.gov.caixa.fgts.trabalhador.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_beneficios_caixa",
+    "label": "Benefícios Sociais CAIXA",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.caixa.trabalhador/br.gov.caixa.trabalhador.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_anatel",
+    "label": "Anatel Consumidor",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.com.anatel.consumidor/br.com.anatel.consumidor.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_consumidor_gov",
+    "label": "Consumidor.gov.br",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.com.consumidor/br.com.consumidor.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_sinesp",
+    "label": "Sinesp Cidadão",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.sinesp.cidadao.android/br.gov.sinesp.cidadao.android.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_mg_app",
+    "label": "MG App - Cidadão",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.prodemge.projetosocialminas/br.gov.prodemge.projetosocialminas.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_serasa",
+    "label": "Serasa",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.com.serasaexperian.consumidor/br.com.serasaexperian.consumidor.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_cemig",
+    "label": "Cemig",
+    "category": "Aplicativos brasileiros",
+    "components": []
+  },
+  {
+    "drawable": "flow_copasa",
+    "label": "Copasa",
+    "category": "Aplicativos brasileiros",
+    "components": []
+  },
+  {
+    "drawable": "flow_poupatempo",
+    "label": "Poupatempo",
+    "category": "Aplicativos brasileiros",
+    "components": []
+  },
+  {
+    "drawable": "flow_enem",
+    "label": "ENEM",
+    "category": "Aplicativos brasileiros",
+    "components": []
   }
 ]

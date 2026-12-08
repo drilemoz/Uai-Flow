@@ -261,4 +261,39 @@
   <item component="ComponentInfo{com.booking/com.booking.startup.HomeActivity}" drawable="flow_booking" />
   <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.activities.HomeActivity}" drawable="flow_airbnb" />
   <item component="ComponentInfo{com.waze/com.waze.FreeMapAppActivity}" drawable="flow_waze" />
+  <item component="ComponentInfo{com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity}" drawable="flow_steam" />
+  <item component="ComponentInfo{com.microsoft.xboxone.smartglass/com.microsoft.xboxone.smartglass.MainActivity}" drawable="flow_xbox" />
+  <item component="ComponentInfo{com.scee.psxandroid/com.scee.psxandroid.activity.SplashActivity}" drawable="flow_playstation" />
+  <item component="ComponentInfo{com.roblox.client/com.roblox.client.ActivityProtocolLaunch}" drawable="flow_roblox" />
+  <item component="ComponentInfo{com.mojang.minecraftpe/com.mojang.minecraftpe.MainActivity}" drawable="flow_minecraft" />
+  <item component="ComponentInfo{com.ea.gp.fifamobile/com.ea.gp.fifamobile.MainActivity}" drawable="flow_fc_mobile" />
+  <item component="ComponentInfo{jp.konami.pesam/jp.konami.pesam.MainActivity}" drawable="flow_efootball" />
+  <item component="ComponentInfo{com.dts.freefireth/com.dts.freefireth.FFMainActivity}" drawable="flow_free_fire" />
+  <item component="ComponentInfo{com.dts.freefiremax/com.dts.freefiremax.FFMainActivity}" drawable="flow_free_fire_max" />
+  <item component="ComponentInfo{com.tencent.ig/com.epicgames.ue4.SplashActivity}" drawable="flow_pubg_mobile" />
+  <item component="ComponentInfo{com.activision.callofduty.shooter/com.tencent.tmgp.cod.CODMainActivity}" drawable="flow_cod_mobile" />
+  <item component="ComponentInfo{com.supercell.clashroyale/com.supercell.clashroyale.GameApp}" drawable="flow_clash_royale" />
+  <item component="ComponentInfo{com.supercell.clashofclans/com.supercell.clashofclans.GameApp}" drawable="flow_clash_of_clans" />
+  <item component="ComponentInfo{com.supercell.brawlstars/com.supercell.brawlstars.GameApp}" drawable="flow_brawl_stars" />
+  <item component="ComponentInfo{com.kiloo.subwaysurf/com.unity3d.player.UnityPlayerActivity}" drawable="flow_subway_surfers" />
+  <item component="ComponentInfo{com.king.candycrushsaga/com.king.candycrushsaga.CandyCrushSagaActivity}" drawable="flow_candy_crush" />
+  <item component="ComponentInfo{com.gameloft.android.ANMP.GloftA9HM/com.gameloft.android.ANMP.GloftA9HM.MainActivity}" drawable="flow_asphalt_legends" />
+  <item component="ComponentInfo{org.ppsspp.ppsspp/org.ppsspp.ppsspp.PpssppActivity}" drawable="flow_ppsspp" />
+  <item component="ComponentInfo{com.retroarch/com.retroarch.browser.mainmenu.MainMenuActivity}" drawable="flow_retroarch" />
+  <item component="ComponentInfo{br.gov.meugovbr/br.gov.meugovbr.MainActivity}" drawable="flow_govbr" />
+  <item component="ComponentInfo{br.gov.dataprev.meuinss/br.gov.dataprev.meuinss.MainActivity}" drawable="flow_meu_inss" />
+  <item component="ComponentInfo{br.gov.dataprev.carteiradigital/br.gov.dataprev.carteiradigital.MainActivity}" drawable="flow_ctps_digital" />
+  <item component="ComponentInfo{br.gov.datasus.cnsdigital/br.gov.datasus.cnsdigital.MainActivity}" drawable="flow_sus_digital" />
+  <item component="ComponentInfo{br.gov.economia.receita.rfb/br.gov.economia.receita.rfb.MainActivity}" drawable="flow_receita_federal" />
+  <item component="ComponentInfo{br.gov.serpro.cnhe/br.gov.serpro.cnhe.MainActivity}" drawable="flow_cnh_brasil" />
+  <item component="ComponentInfo{br.jus.tse.eleitoral.etitulo/br.jus.tse.eleitoral.etitulo.MainActivity}" drawable="flow_etitulo" />
+  <item component="ComponentInfo{br.gov.caixa.bolsafamilia/br.gov.caixa.bolsafamilia.MainActivity}" drawable="flow_bolsa_familia" />
+  <item component="ComponentInfo{br.gov.dataprev.meucadunico/br.gov.dataprev.meucadunico.MainActivity}" drawable="flow_cadunico" />
+  <item component="ComponentInfo{br.gov.caixa.fgts.trabalhador/br.gov.caixa.fgts.trabalhador.MainActivity}" drawable="flow_fgts" />
+  <item component="ComponentInfo{br.gov.caixa.trabalhador/br.gov.caixa.trabalhador.MainActivity}" drawable="flow_beneficios_caixa" />
+  <item component="ComponentInfo{br.com.anatel.consumidor/br.com.anatel.consumidor.MainActivity}" drawable="flow_anatel" />
+  <item component="ComponentInfo{br.com.consumidor/br.com.consumidor.MainActivity}" drawable="flow_consumidor_gov" />
+  <item component="ComponentInfo{br.gov.sinesp.cidadao.android/br.gov.sinesp.cidadao.android.MainActivity}" drawable="flow_sinesp" />
+  <item component="ComponentInfo{br.gov.prodemge.projetosocialminas/br.gov.prodemge.projetosocialminas.MainActivity}" drawable="flow_mg_app" />
+  <item component="ComponentInfo{br.com.serasaexperian.consumidor/br.com.serasaexperian.consumidor.MainActivity}" drawable="flow_serasa" />
 </resources>

@@ -1,5 +1,10 @@
 # Histórico do Uai Flow
 
+## 1.0.4 (versionCode 5)
+- 40 conversões adicionais: 20 jogos e plataformas, 20 aplicativos brasileiros.
+- 200 ícones ativos, 291 associações candidatas e 31 variantes de calendário; recursos anteriores e assinatura preservados.
+- Novos ícones: Steam, Xbox, PlayStation App, Epic Games, Roblox, Minecraft, EA SPORTS FC Mobile, eFootball, Free Fire, Free Fire MAX, PUBG MOBILE, Call of Duty Mobile, Clash Royale, Clash of Clans, Brawl Stars, Subway Surfers, Candy Crush Saga, Asphalt Legends, PPSSPP, RetroArch, gov.br, Meu INSS, Carteira de Trabalho Digital, Meu SUS Digital, Receita Federal, CNH do Brasil, e-Título, Bolsa Família, Cadastro Único, FGTS, Benefícios Sociais CAIXA, Anatel Consumidor, Consumidor.gov.br, Sinesp Cidadão, MG App - Cidadão, Serasa, Cemig, Copasa, Poupatempo, ENEM.
+
 ## 1.0.3 (versionCode 4)
 - 40 conversões de produtividade, ferramentas, compras e serviços (incluindo Obsidian, pois Shopee já estava no catálogo).
 - 160 ícones ativos, 256 associações candidatas e 31 datas; recursos anteriores e assinatura preservados.
