@@ -366,5 +366,1011 @@
       "alsistemas.uaiflow/alsistemas.uaiflow.MainActivity"
     ],
     "category": "AL Sistemas"
+  },
+  {
+    "drawable": "flow_whatsapp_business",
+    "label": "WhatsApp Business",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "com.whatsapp.w4b/com.whatsapp.Main"
+    ]
+  },
+  {
+    "drawable": "flow_messenger",
+    "label": "Messenger",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "com.facebook.orca/com.facebook.orca.auth.StartScreenActivity",
+      "com.facebook.orca/com.facebook.messenger.intents.IntentHandlerActivity"
+    ]
+  },
+  {
+    "drawable": "flow_signal",
+    "label": "Signal",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "org.thoughtcrime.securesms/org.thoughtcrime.securesms.MainActivity",
+      "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity"
+    ]
+  },
+  {
+    "drawable": "flow_facebook_lite",
+    "label": "Facebook Lite",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "com.facebook.lite/com.facebook.lite.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_x",
+    "label": "X",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "com.twitter.android/com.twitter.app.main.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_discord",
+    "label": "Discord",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "com.discord/com.discord.main.MainActivity",
+      "com.discord/com.discord.app.AppActivity$Main"
+    ]
+  },
+  {
+    "drawable": "flow_linkedin",
+    "label": "LinkedIn",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity",
+      "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivityDefault"
+    ]
+  },
+  {
+    "drawable": "flow_zoom",
+    "label": "Zoom",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "us.zoom.videomeetings/us.zoom.videomeetings.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "flow_meet",
+    "label": "Google Meet",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity",
+      "com.google.android.apps.meetings/com.google.android.apps.meetings.home.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_spotify",
+    "label": "Spotify",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "com.spotify.music/com.spotify.music.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_reddit",
+    "label": "Reddit",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "com.reddit.frontpage/com.reddit.frontpage.MainActivity",
+      "com.reddit.frontpage/com.reddit.launch.main.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_google",
+    "label": "Google",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.apps.gsa.velour.DynamicActivityTrampoline"
+    ]
+  },
+  {
+    "drawable": "flow_docs",
+    "label": "Documentos",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.homescreen.HomescreenActivity",
+      "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity"
+    ]
+  },
+  {
+    "drawable": "flow_sheets",
+    "label": "Planilhas",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.homescreen.HomescreenActivity"
+    ]
+  },
+  {
+    "drawable": "flow_slides",
+    "label": "Apresentações",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.editors.homescreen.HomescreenActivity"
+    ]
+  },
+  {
+    "drawable": "flow_translate",
+    "label": "Google Tradutor",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity",
+      "com.google.android.apps.translate/com.google.android.apps.translate.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_lens",
+    "label": "Google Lens",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.ar.lens/com.google.vr.apps.ornament.app.lens.LensLauncherActivity"
+    ]
+  },
+  {
+    "drawable": "flow_authenticator",
+    "label": "Google Authenticator",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"
+    ]
+  },
+  {
+    "drawable": "flow_wallet",
+    "label": "Google Carteira",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity"
+    ]
+  },
+  {
+    "drawable": "flow_home",
+    "label": "Google Home",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.chromecast.app/com.google.android.apps.chromecast.app.DiscoveryActivity"
+    ]
+  },
+  {
+    "drawable": "flow_fit",
+    "label": "Google Fit",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.fitness/com.google.android.apps.fitness.MainActivity",
+      "com.google.android.apps.fitness/com.google.android.apps.fitness.welcome.WelcomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_earth",
+    "label": "Google Earth",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.earth/com.google.earth.EarthActivity"
+    ]
+  },
+  {
+    "drawable": "flow_news",
+    "label": "Google Notícias",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity"
+    ]
+  },
+  {
+    "drawable": "flow_one",
+    "label": "Google One",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.MainActivity",
+      "com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "flow_play_games",
+    "label": "Google Play Jogos",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity",
+      "com.google.android.play.games/com.google.android.gms.games.ui.GamesActivity"
+    ]
+  },
+  {
+    "drawable": "flow_classroom",
+    "label": "Google Classroom",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.classroom/com.google.android.apps.classroom.ClassroomActivity"
+    ]
+  },
+  {
+    "drawable": "flow_arts",
+    "label": "Google Arts & Culture",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.cultural/com.google.android.apps.cultural.activities.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_tasks",
+    "label": "Google Tarefas",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.tasks/com.google.android.apps.tasks.ui.TaskListsActivity"
+    ]
+  },
+  {
+    "drawable": "flow_find_hub",
+    "label": "Google Localizador",
+    "category": "Aplicativos do Google",
+    "components": [
+      "com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity",
+      "com.google.android.apps.adm/com.google.android.apps.adm.ui.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_aliexpress",
+    "label": "AliExpress",
+    "category": "Tela inicial",
+    "components": [
+      "com.alibaba.aliexpresshd/com.aliexpress.module.welcome.SplashActivity",
+      "com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.SplashActivity",
+      "com.alibaba.aliexpresshd/com.aliexpress.module.home.MainActivity",
+      "com.alibaba.aliexpresshd/com.aliexpress.app.FirstActivity"
+    ]
+  },
+  {
+    "drawable": "flow_gemini",
+    "label": "Gemini",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity"
+    ]
+  },
+  {
+    "drawable": "flow_assistant",
+    "label": "Assistente Google",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity"
+    ]
+  },
+  {
+    "drawable": "flow_uai_glass",
+    "label": "Uai Glass",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.uaiglass/alsistemas.uaiglass.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_uai_sentinela",
+    "label": "Uai Sentinela",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.uaisentinela/alsistemas.uaisentinela.launcher.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "flow_uai_teclado",
+    "label": "Uai Teclado",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.uaiteclado/alsistemas.uaiteclado.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_uai_cicloviagem",
+    "label": "Uai Cicloviagem",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.uaicicloviagem/alsistemas.uaicicloviagem.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_tatica_manager",
+    "label": "Tática Manager",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.taticamanager/alsistemas.taticamanager.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_uai_music",
+    "label": "Uai Music",
+    "category": "Música e entretenimento",
+    "components": [
+      "alsistemas.uaimusic/alsistemas.uaimusic.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_nubank",
+    "label": "Nubank",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "com.nu.production/br.com.nubank.shell.screens.splash.SplashActivity",
+      "com.nu.production/br.com.nubank.app.valhalla.ValhallaBaseSplashActivity",
+      "com.nu.production/br.com.nubank.app.LegacySplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_mercado_pago",
+    "label": "Mercado Pago",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "com.mercadopago.wallet/com.mercadopago.wallet.MainActivity",
+      "com.mercadopago.wallet/com.mercadopago.wallet.SplashActivity",
+      "com.mercadopago.wallet/com.mercadopago.wallet.SplashActivityAliasDefault"
+    ]
+  },
+  {
+    "drawable": "flow_inter",
+    "label": "Banco Inter",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "br.com.intermedium/br.com.intermedium.MainActivity",
+      "br.com.intermedium/br.com.intermedium.ui.splash.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_itau",
+    "label": "Itaú",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "com.itau/com.itau.MainActivity",
+      "com.itau/com.itau.ui.splash.SplashActivity",
+      "com.itau/br.com.itau.pf.modules.features.appUse.appStart.splash.view.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_bradesco",
+    "label": "Bradesco",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "com.bradesco/com.bradesco.MainActivity",
+      "com.bradesco/com.bradesco.splash.SplashActivity",
+      "com.bradesco/br.com.bradesco.integrador.splash.SplashIconDefault"
+    ]
+  },
+  {
+    "drawable": "flow_bb",
+    "label": "Banco do Brasil",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "br.com.bb.android/br.com.bb.android.MainActivity",
+      "br.com.bb.android/br.com.bb.android.activity.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_caixa",
+    "label": "CAIXA",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "br.com.gabba.Caixa/br.com.gabba.Caixa.MainActivity",
+      "br.com.gabba.Caixa/br.com.gabba.Caixa.SplashActivity",
+      "br.com.gabba.Caixa/br.bixZo4.sANx07.ogvrc7.ui.wShPG1.uIWcC3"
+    ]
+  },
+  {
+    "drawable": "flow_caixa_tem",
+    "label": "CAIXA Tem",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "br.gov.caixa.tem/br.gov.caixa.tem.MainActivity",
+      "br.gov.caixa.tem/br.gov.caixa.tem.activities.MainActivity",
+      "br.gov.caixa.tem/br.gov.caixa.tem.ui.activities.SplashScreenAnimation"
+    ]
+  },
+  {
+    "drawable": "flow_santander",
+    "label": "Santander",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "com.santander.app/com.santander.app.MainActivity",
+      "com.santander.app/com.santander.app.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_picpay",
+    "label": "PicPay",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "com.picpay/com.picpay.MainActivity",
+      "com.picpay/com.picpay.splash.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_pagbank",
+    "label": "PagBank",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "br.com.uol.ps.myaccount/br.com.uol.ps.myaccount.MainActivity",
+      "br.com.uol.ps.myaccount/br.com.uol.ps.myaccount.ui.splash.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_c6",
+    "label": "C6 Bank",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "com.c6bank.app/com.c6bank.app.MainActivity",
+      "com.c6bank.app/com.c6bank.app.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_neon",
+    "label": "Neon",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "br.com.neon/br.com.neon.MainActivity",
+      "br.com.neon/br.com.neon.ui.splash.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_pan",
+    "label": "Banco PAN",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "br.com.bancopan.cartoes/br.com.bancopan.cartoes.MainActivity",
+      "br.com.bancopan.cartoes/br.com.bancopan.cartoes.SplashActivity",
+      "br.com.bancopan.cartoes/com.btg.pactual.banking.SplashScreenActivity"
+    ]
+  },
+  {
+    "drawable": "flow_next",
+    "label": "next",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "br.com.bradesco.next/br.com.bradesco.next.MainActivity",
+      "br.com.bradesco.next/br.com.bradesco.next.SplashActivity",
+      "br.com.bradesco.next/br.com.next.ui.activity.SplashActivity_"
+    ]
+  },
+  {
+    "drawable": "flow_sicredi",
+    "label": "Sicredi",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "br.com.sicredi.app/br.com.sicredi.app.MainActivity",
+      "br.com.sicredi.app/br.com.sicredi.app.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_sicoob",
+    "label": "Sicoob",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "br.com.sicoobnet/br.com.sicoobnet.MainActivity",
+      "br.com.sicoobnet/br.com.sicoobnet.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_paypal",
+    "label": "PayPal",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.MainActivity",
+      "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_wise",
+    "label": "Wise",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "com.transferwise.android/com.transferwise.android.MainActivity",
+      "com.transferwise.android/com.transferwise.android.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_recargapay",
+    "label": "RecargaPay",
+    "category": "Bancos e pagamentos",
+    "components": [
+      "com.recarga.recarga/com.recarga.recarga.MainActivity",
+      "com.recarga.recarga/com.recarga.recarga.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_youtube_music",
+    "label": "YouTube Music",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity"
+    ]
+  },
+  {
+    "drawable": "flow_apple_music",
+    "label": "Apple Music",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.apple.android.music/com.apple.android.music.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_deezer",
+    "label": "Deezer",
+    "category": "Música e entretenimento",
+    "components": [
+      "deezer.android.app/com.deezer.android.ui.activity.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "flow_amazon_music",
+    "label": "Amazon Music",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.amazon.mp3/com.amazon.mp3.MainActivity",
+      "com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "flow_soundcloud",
+    "label": "SoundCloud",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.soundcloud.android/com.soundcloud.android.main.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "flow_tidal",
+    "label": "TIDAL",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.aspiro.tidal/com.aspiro.tidal.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_shazam",
+    "label": "Shazam",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.shazam.android/com.shazam.android.activities.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_musixmatch",
+    "label": "Musixmatch",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.musixmatch.android.lyrify/com.musixmatch.android.ui.activity.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_poweramp",
+    "label": "Poweramp",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.maxmpz.audioplayer/com.maxmpz.audioplayer.player.PlayerActivity"
+    ]
+  },
+  {
+    "drawable": "flow_netflix",
+    "label": "Netflix",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity"
+    ]
+  },
+  {
+    "drawable": "flow_prime_video",
+    "label": "Prime Video",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "flow_disney_plus",
+    "label": "Disney+",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.disney.disneyplus/com.disney.disneyplus.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_hbo_max",
+    "label": "HBO Max",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.wbd.stream/com.wbd.stream.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_globoplay",
+    "label": "Globoplay",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.globo.globotv/com.globo.globotv.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_paramount_plus",
+    "label": "Paramount+",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.cbs.ca/com.cbs.app.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_crunchyroll",
+    "label": "Crunchyroll",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.activities.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_twitch",
+    "label": "Twitch",
+    "category": "Música e entretenimento",
+    "components": [
+      "tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity"
+    ]
+  },
+  {
+    "drawable": "flow_pluto_tv",
+    "label": "Pluto TV",
+    "category": "Música e entretenimento",
+    "components": [
+      "tv.pluto.android/tv.pluto.android.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_vlc",
+    "label": "VLC",
+    "category": "Música e entretenimento",
+    "components": [
+      "org.videolan.vlc/org.videolan.vlc.StartActivity"
+    ]
+  },
+  {
+    "drawable": "flow_binance",
+    "label": "Binance",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.binance.dev/com.eaas.launcher.activities.main.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_podcasts",
+    "label": "Podcasts",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.google.android.apps.podcasts/com.google.android.apps.podcasts.PodcastsActivity"
+    ]
+  },
+  {
+    "drawable": "flow_dimo",
+    "label": "Dimo",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.ccc.notification/com.motorola.engageapp.ui.MotopayActivity"
+    ]
+  },
+  {
+    "drawable": "flow_word",
+    "label": "Microsoft Word",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.word/com.microsoft.office.word.WordActivity"
+    ]
+  },
+  {
+    "drawable": "flow_excel",
+    "label": "Microsoft Excel",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.excel/com.microsoft.office.excel.ExcelActivity"
+    ]
+  },
+  {
+    "drawable": "flow_powerpoint",
+    "label": "Microsoft PowerPoint",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PowerPointActivity"
+    ]
+  },
+  {
+    "drawable": "flow_outlook",
+    "label": "Microsoft Outlook",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_onedrive",
+    "label": "Microsoft OneDrive",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.skydrive/com.microsoft.skydrive.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_onenote",
+    "label": "Microsoft OneNote",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_notion",
+    "label": "Notion",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "notion.id/notion.local.id.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_evernote",
+    "label": "Evernote",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.evernote/com.evernote.ui.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_todoist",
+    "label": "Todoist",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.todoist/com.todoist.activity.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_trello",
+    "label": "Trello",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.trello/com.trello.home.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_slack",
+    "label": "Slack",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.Slack/com.Slack.ui.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_teams",
+    "label": "Microsoft Teams",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.teams/com.microsoft.teams.Launcher"
+    ]
+  },
+  {
+    "drawable": "flow_acrobat",
+    "label": "Adobe Acrobat",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.adobe.reader/com.adobe.reader.AdobeReader"
+    ]
+  },
+  {
+    "drawable": "flow_canva",
+    "label": "Canva",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.canva.editor/com.canva.editor.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "flow_capcut",
+    "label": "CapCut",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.lemon.lvoverseas/com.vega.main.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_bitwarden",
+    "label": "Bitwarden",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_zarchiver",
+    "label": "ZArchiver",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "ru.zdevs.zarchiver/ru.zdevs.zarchiver.ZArchiver"
+    ]
+  },
+  {
+    "drawable": "flow_termux",
+    "label": "Termux",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.termux/com.termux.app.TermuxActivity"
+    ]
+  },
+  {
+    "drawable": "flow_github",
+    "label": "GitHub",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.github.android/com.github.android.activities.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_microsoft_365",
+    "label": "Microsoft 365 Copilot",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.officehubrow/com.microsoft.office.officehubrow.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_obsidian",
+    "label": "Obsidian",
+    "category": "Produtividade e arquivos",
+    "components": []
+  },
+  {
+    "drawable": "flow_amazon_shopping",
+    "label": "Amazon Shopping",
+    "category": "Compras e serviços",
+    "components": [
+      "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_mercado_livre",
+    "label": "Mercado Livre",
+    "category": "Compras e serviços",
+    "components": [
+      "com.mercadolibre/com.mercadolibre.activities.home.HomeActivity",
+      "com.mercadolibre/com.mercadolibre.SplashActivityAliasDefault"
+    ]
+  },
+  {
+    "drawable": "flow_olx",
+    "label": "OLX",
+    "category": "Compras e serviços",
+    "components": [
+      "com.schibsted.bomnegocio.androidApp/com.schibsted.bomnegocio.androidApp.activities.MainActivity",
+      "com.schibsted.bomnegocio.androidApp/com.olxbr.splash.implementation.presentation.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_ifood",
+    "label": "iFood",
+    "category": "Compras e serviços",
+    "components": [
+      "br.com.brainweb.ifood/br.com.ifood.app.MainActivity",
+      "br.com.brainweb.ifood/br.com.brainweb.ifood.AppIcon"
+    ]
+  },
+  {
+    "drawable": "flow_rappi",
+    "label": "Rappi",
+    "category": "Compras e serviços",
+    "components": [
+      "com.grability.rappi/com.grability.rappi.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_uber",
+    "label": "Uber",
+    "category": "Compras e serviços",
+    "components": [
+      "com.ubercab/com.ubercab.presidio.app.core.root.RootActivity"
+    ]
+  },
+  {
+    "drawable": "flow_99",
+    "label": "99",
+    "category": "Compras e serviços",
+    "components": [
+      "com.taxis99/com.taxis99.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_indrive",
+    "label": "inDrive",
+    "category": "Compras e serviços",
+    "components": [
+      "sinet.startup.inDriver/sinet.startup.inDriver.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_shein",
+    "label": "SHEIN",
+    "category": "Compras e serviços",
+    "components": [
+      "com.zzkko/com.zzkko.ui.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_temu",
+    "label": "Temu",
+    "category": "Compras e serviços",
+    "components": [
+      "com.einnovation.temu/com.einnovation.temu.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_magalu",
+    "label": "Magalu",
+    "category": "Compras e serviços",
+    "components": [
+      "com.luizalabs.mlapp/com.luizalabs.mlapp.activity.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_casas_bahia",
+    "label": "Casas Bahia",
+    "category": "Compras e serviços",
+    "components": [
+      "br.com.casasbahia/br.com.casasbahia.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_americanas",
+    "label": "Americanas",
+    "category": "Compras e serviços",
+    "components": [
+      "com.b2w.americanas/com.b2w.americanas.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_carrefour",
+    "label": "Carrefour",
+    "category": "Compras e serviços",
+    "components": [
+      "br.com.carrefour/br.com.carrefour.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_correios",
+    "label": "Correios",
+    "category": "Compras e serviços",
+    "components": [
+      "br.com.correios.preatendimento/br.com.correios.preatendimento.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_melhor_envio",
+    "label": "Melhor Envio",
+    "category": "Compras e serviços",
+    "components": [
+      "com.melhorenvio.app/com.melhorenvio.app.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_booking",
+    "label": "Booking.com",
+    "category": "Compras e serviços",
+    "components": [
+      "com.booking/com.booking.startup.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_airbnb",
+    "label": "Airbnb",
+    "category": "Compras e serviços",
+    "components": [
+      "com.airbnb.android/com.airbnb.android.activities.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_waze",
+    "label": "Waze",
+    "category": "Compras e serviços",
+    "components": [
+      "com.waze/com.waze.FreeMapAppActivity"
+    ]
   }
 ]

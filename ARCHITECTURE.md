@@ -10,3 +10,5 @@ Aplicativo Android nativo Java, derivado da versão Uai Glass 1.0.23. Namespace,
 - `scripts/render_flow.py`: renderizador; desenhos de sistema específicos e símbolos herdados com tratamento visual Flow. Não altera associações.
 - `scripts/validate.py`: consistência do catálogo, PNGs, XMLs, calendário, temas Android e biblioteca de referência.
 - `.github/workflows`: build com SDK 36 e publicação do APK único, sem artifact instalável. Scripts de assinatura e metadados usam nome e pacote Flow.
+
+Estado em 1.0.3: 160 ícones, 191 mestres Flow e 256 associações candidatas. As 40 conversões usam a biblioteca de referência e o renderizador compartilhado.
