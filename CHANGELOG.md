@@ -1,5 +1,15 @@
 # Histórico do Uai Flow
 
+## 1.0.10 (versionCode 11)
+- Terceira rodada Luminous: 40 ícones financeiros e de mídia, incluindo Nubank, Mercado Pago e Binance.
+- 120/385 ícones revisados acumulados; 345 recursos da versão anterior não modificados, 31 datas e 370 associações preservadas.
+- SDK 36, identidade, assinatura e atualizador preservados; build Android pendente.
+
+## 1.0.9 (versionCode 10)
+- Segunda rodada Luminous: 40 novos desenhos de Google, comunicação e AL Sistemas, incluindo Business Suite e Meta AI.
+- 80 de 385 ícones revisados; 345 recursos de catálogo não modificados nesta rodada, 31 datas e 370 associações preservadas.
+- SDK 36, identidade, assinatura e atualizador preservados; build Android pendente.
+
 ## 1.0.8 (versionCode 9)
 - Diferenciação visual Luminous em 40 ícones prioritários e 31 datas; novo desenho do calendário estático sem data fixa.
 - 385 ícones e 370 associações candidatas preservados; 345 artes restantes não modificadas.

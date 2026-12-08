@@ -4,6 +4,8 @@ from pathlib import Path
 import json, io, re, math, xml.etree.ElementTree as ET
 import cairosvg
 from flow_luminous import design_v2
+from flow_luminous_round2 import design_v3
+from flow_luminous_round3 import design_v4
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]; BASE=ROOT/'app/src/main'; OUT=BASE/'res/drawable-nodpi'; SVG=ROOT/'artwork/flow'
 WHITE='#ffffff'; DARK='#25303e'; SKY=('#75baff','#2879ec'); GREEN=('#8ce66b','#34bd41'); LIGHT=('#ffffff','#edf0f3'); BLACK=('#50535c','#282b34'); ORANGE=('#ffac66','#f8793b'); GOLD=('#ffe48b','#f5b72c'); PURPLE=('#a68cfc','#6651db')
@@ -32,7 +34,7 @@ def inherited(key):
 
 LUMINOUS_DEFS=''.join([lg('ivory','#ffffff','#dce6ee'),lg('coral','#ff967b','#e83254'),lg('amber','#ffe5a1','#ed9e2d'),lg('aqua','#9cecff','#1680e4'),lg('jade','#9ef2b6','#19ac72'),lg('metal','#f2f7ff','#8ca2ba'),lg('deep_lens','#526caa','#0a1427'),lg('social','#ffbf6e','#bd42d0')])+'<radialGradient id="light" cx="25%" cy="0%" r="90%"><stop stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>'
 def design(key):
- revised=design_v2(key,rect,circle,path,stroke,text,inherited)
+ revised=design_v4(key,rect,circle,path,stroke,text,inherited) or design_v3(key,rect,circle,path,stroke,text,inherited) or design_v2(key,rect,circle,path,stroke,text,inherited)
  if revised is not None:return revised
  if key.startswith('calendar_day_') or key=='calendar':
   day=key.rsplit('_',1)[-1] if key!='calendar' else '31'
@@ -76,7 +78,7 @@ def design(key):
 def render(name):
  key=name.removeprefix('flow_'); (a,b),mark=design(key)
  # Soft rounded-square silhouette, reduced margin, no external stroke.
- revised=design_v2(key,rect,circle,path,stroke,text,inherited) is not None
+ revised=(design_v4(key,rect,circle,path,stroke,text,inherited) or design_v3(key,rect,circle,path,stroke,text,inherited) or design_v2(key,rect,circle,path,stroke,text,inherited)) is not None
  extra=LUMINOUS_DEFS if revised else ""
  light='<rect x="5" y="5" width="118" height="118" rx="27" fill="url(#light)"/>' if revised else ""
  xml=f'<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128"><defs>{lg("bg",a,b)}{DEFS}{extra}<clipPath id="mask"><rect x="5" y="5" width="118" height="118" rx="27"/></clipPath></defs><g clip-path="url(#mask)"><rect x="5" y="5" width="118" height="118" rx="27" fill="url(#bg)"/>{light}{mark}</g></svg>'

@@ -99,3 +99,22 @@ for name in phase['redesigned']+[f'flow_calendar_day_{day}' for day in range(1,3
     assert 'stroke="url(#rim)"' not in art
 assert '>31</text>' not in masters['flow_calendar'].read_text()
 print('40 ícones Luminous + 31 datas; calendário estático sem dia fixo.')
+
+phase2=json.loads((root_dir/'reference/round_1_0_9.json').read_text())
+assert len(set(phase2['redesigned']))==40 and set(phase2['redesigned'])<=names
+assert not set(phase2['redesigned'])&set(phase['redesigned'])
+for name in phase2['redesigned']:
+    art=masters[name].read_text()
+    assert 'id="light"' in art and 'fill="url(#light)"' in art
+    assert 'stroke="url(#rim)"' not in art
+print('80 ícones revisados em duas rodadas Luminous.')
+
+phase3=json.loads((root_dir/'reference/round_1_0_10.json').read_text())
+assert len(set(phase3['redesigned']))==40 and set(phase3['redesigned'])<=names
+assert not set(phase3['redesigned']) & (set(phase['redesigned'])|set(phase2['redesigned']))
+for name in phase3['redesigned']:
+    art=masters[name].read_text()
+    assert 'id="light"' in art and 'fill="url(#light)"' in art
+    assert 'stroke="url(#rim)"' not in art
+assert "versionCode 11; versionName '1.0.10'" in gradle
+print('120 ícones revisados em três rodadas Luminous.')

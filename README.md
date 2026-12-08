@@ -1,12 +1,18 @@
-# Uai Flow 1.0.8
+# Uai Flow 1.0.10
 
 Pacote de ícones independente da AL Sistemas, inspirado no ColorOS 16 (OPPO), com desenho vetorial próprio. Não é um produto oficial da OPPO. Base técnica: Uai Glass 1.0.23. Não altera a instalação do Glass.
 
-- Identificador: `alsistemas.uaiflow`; versionCode 9; minSdk 23; compileSdk/targetSdk 36; Java 17.
+- Identificador: `alsistemas.uaiflow`; versionCode 11; minSdk 23; compileSdk/targetSdk 36; Java 17.
 - 385 ícones no catálogo, 370 associações candidatas e 31 imagens adicionais para calendário dinâmico (5 componentes). O funcionamento das associações e da data depende do launcher.
 - PNG RGBA 512×512, produzido a partir de SVG em 1024×1024, sem contorno externo branco.
 - Catálogo pesquisável, seleção manual, diagnóstico de associações e central de atualizações com velocidade, progresso, cancelamento, nova tentativa, Wi-Fi e verificação de integridade e assinatura.
 - Chrome tem ícone dedicado; o navegador genérico usa desenho inspirado no navegador do ColorOS. A loja de apps usa a linguagem visual da loja ColorOS.
+
+## Rodada 1.0.10 — Luminous
+Terceira rodada: 40 ícones de bancos, pagamentos e mídia; 120/385 ícones revisados. Inclui Nubank, Mercado Pago e Binance; Dimo e Podcasts ficam para uma rodada posterior. Composições vetoriais próprias, com símbolos herdados em Paramount+ e Binance. Margens, associações e 31 datas preservadas. Lista em `reference/round_1_0_10.json`.
+
+## Rodada 1.0.9 — Luminous
+Segunda fase: 40 ícones de Google, comunicação e AL Sistemas, incluindo Business Suite e Meta AI. Pictogramas próprios em camadas, sem borda externa. 80/385 ícones revisados no total; 31 datas e 370 associações preservadas. Lista em `reference/round_1_0_9.json`.
 
 ## Rodada 1.0.8 — Luminous
 Primeira fase de diferenciação do Glass: 40 ícones prioritários e 31 variantes do calendário. Novo módulo `scripts/flow_luminous.py`, com formas e composição próprias, luz interna e profundidade por camadas. TikTok e ChatGPT mantêm símbolos herdados por reconhecimento, com composição nova. Margens de 20 px e resolução de 512 px preservadas. Fallback estático do calendário sem número fixo; data real depende de suporte do launcher. Catálogo, associações, identidade Android, atualizador e workflows preservados. Lista em `reference/round_1_0_8.json`. Referência estética, sem pretensão de réplica exata: https://www.oppo.com/in/coloros16/.
