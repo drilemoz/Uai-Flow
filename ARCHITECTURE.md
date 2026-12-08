@@ -11,4 +11,4 @@ Aplicativo Android nativo Java, derivado da versão Uai Glass 1.0.23. Namespace,
 - `scripts/validate.py`: consistência do catálogo, PNGs, XMLs, calendário, temas Android e biblioteca de referência.
 - `.github/workflows`: build com SDK 36 e publicação do APK único, sem artifact instalável. Scripts de assinatura e metadados usam nome e pacote Flow.
 
-Estado em 1.0.4: 200 ícones, 231 mestres Flow e 291 associações candidatas. As 40 conversões usam a biblioteca de referência e o renderizador compartilhado.
+Estado em 1.0.5: 240 ícones, 271 mestres Flow e 334 associações candidatas. O renderizador inclui dez pictogramas inéditos para o diagnóstico, sem alterar a biblioteca Glass. O arquivo `reference/diagnostic_1_0_4_pending.json` documenta os 37 componentes corrigidos e é utilizado no teste de regressão.

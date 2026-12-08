@@ -1,5 +1,12 @@
 # Histórico do Uai Flow
 
+## 1.0.5 (versionCode 6)
+- 40 novos ícones; 240 ativos, 334 associações, 31 variantes de calendário.
+- 37 componentes do diagnóstico local agora têm correspondência exata. Magalu e PicPay receberam aliases; Hello Feed, helloYOU e Moto Store têm recursos próprios.
+- 10 pictogramas inéditos: bilibili, Business Suite, Dragons, ElevenLabs, FlightAware, Kwai Lite, Meta AI, Nova Launcher, Nova Launcher Prime e Yoosee.
+- 30 conversões da biblioteca: AccuBattery, Ajuda do dispositivo, App Box, DevCheck, Dreamina AI, Indeed Empregos, FreeReels, Glint Reels, GoodShort, Hello Feed, helloYOU, Jogos Motorola, Moto, Moto Store, Muse, NetShort, Pixlr, Planos de fundo, Planos de fundo interativos, PlotPop, Rádio FM, Snaptube, Vivo, YouGov, Zedge, Microsoft SwiftKey, Firefox, Brave, Microsoft Edge, Opera.
+- 200 ícones anteriores, calendário, SDK 36, assinatura e publicação preservados.
+
 ## 1.0.4 (versionCode 5)
 - 40 conversões adicionais: 20 jogos e plataformas, 20 aplicativos brasileiros.
 - 200 ícones ativos, 291 associações candidatas e 31 variantes de calendário; recursos anteriores e assinatura preservados.

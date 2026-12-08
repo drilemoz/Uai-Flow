@@ -780,7 +780,8 @@
     "category": "Bancos e pagamentos",
     "components": [
       "com.picpay/com.picpay.MainActivity",
-      "com.picpay/com.picpay.splash.SplashActivity"
+      "com.picpay/com.picpay.splash.SplashActivity",
+      "com.picpay/com.picpay.PicpayIconAlias"
     ]
   },
   {
@@ -1306,7 +1307,8 @@
     "label": "Magalu",
     "category": "Compras e serviços",
     "components": [
-      "com.luizalabs.mlapp/com.luizalabs.mlapp.activity.MainActivity"
+      "com.luizalabs.mlapp/com.luizalabs.mlapp.activity.MainActivity",
+      "com.luizalabs.mlapp/com.luizalabs.mlapp.home.ui.MainActivity"
     ]
   },
   {
@@ -1682,5 +1684,326 @@
     "label": "ENEM",
     "category": "Aplicativos brasileiros",
     "components": []
+  },
+  {
+    "drawable": "flow_accubattery",
+    "label": "AccuBattery",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.digibites.accubattery/com.digibites.abatterysaver.BatterySaverActivity"
+    ]
+  },
+  {
+    "drawable": "flow_moto_help",
+    "label": "Ajuda do dispositivo",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.genie/com.motorola.genie.main.start.LaunchActivity"
+    ]
+  },
+  {
+    "drawable": "flow_moto_appbox",
+    "label": "App Box",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.brapps/com.motorola.brapps.ui.BrAppsActivityImpl"
+    ]
+  },
+  {
+    "drawable": "flow_bilibili",
+    "label": "bilibili",
+    "category": "Entretenimento",
+    "components": [
+      "com.bilibili.app.in/tv.danmaku.bili.MainActivityV2"
+    ]
+  },
+  {
+    "drawable": "flow_business_suite",
+    "label": "Meta Business Suite",
+    "category": "Produtividade",
+    "components": [
+      "com.facebook.pages.app/com.facebook.pages.app.auth.PagesManagerLoginActivity"
+    ]
+  },
+  {
+    "drawable": "flow_devcheck",
+    "label": "DevCheck",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "flar2.devcheck/flar2.devcheck.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_dragons",
+    "label": "Dragons",
+    "category": "Jogos",
+    "components": [
+      "com.kabam.doamobile/com.kabam.doamobile.DoamActivity"
+    ]
+  },
+  {
+    "drawable": "flow_dreamina",
+    "label": "Dreamina AI",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.lemon.dreamina/com.bytedance.dreamina.host.launch.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_elevenlabs",
+    "label": "ElevenLabs",
+    "category": "Inteligência artificial",
+    "components": [
+      "io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_indeed",
+    "label": "Indeed Empregos",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity"
+    ]
+  },
+  {
+    "drawable": "flow_flightaware",
+    "label": "FlightAware",
+    "category": "Viagens",
+    "components": [
+      "com.flightaware.android.liveFlightTracker/com.flightaware.android.liveFlightTracker.splash.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_freereels",
+    "label": "FreeReels",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.freereels.app/com.dramawave.app.splash.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_glint_reels",
+    "label": "Glint Reels",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.glintreels.shortdrama/com.glintreels.shortdrama.feature.activity.LaunchActivity"
+    ]
+  },
+  {
+    "drawable": "flow_goodshort",
+    "label": "GoodShort",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.newreading.goodreels/com.newreading.goodreels.ui.splash.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_hello_feed",
+    "label": "Hello Feed",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloFeedActivity"
+    ]
+  },
+  {
+    "drawable": "flow_hello_you",
+    "label": "helloYOU",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.ccc.notification/com.motorola.loyaltywebview.LoyaltyActivity"
+    ]
+  },
+  {
+    "drawable": "flow_moto_games",
+    "label": "Jogos Motorola",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.GameCenterActivity"
+    ]
+  },
+  {
+    "drawable": "flow_kwai_lite",
+    "label": "Kwai Lite",
+    "category": "Comunicação",
+    "components": [
+      "kwai.lite.video/com.yxcorp.gifshow.tiny.TinyLaunchActivity"
+    ]
+  },
+  {
+    "drawable": "flow_meta_ai",
+    "label": "Meta AI",
+    "category": "Inteligência artificial",
+    "components": [
+      "com.facebook.stella/com.facebook.wearable.companion.silverstone.main.view.SilverstoneMainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_moto",
+    "label": "Moto",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.moto/com.motorola.assist.ui.screens.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_moto_store",
+    "label": "Moto Store",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.ccc.notification/com.motorola.engageapp.ui.MarketplaceActivity"
+    ]
+  },
+  {
+    "drawable": "flow_muse",
+    "label": "Muse",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.facebook.aura/com.facebook.aura.main.AuraMainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_netshort",
+    "label": "NetShort",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.netshort.abroad/com.netshort.abroad.ui.login.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "flow_nova_launcher",
+    "label": "Nova Launcher",
+    "category": "Ferramentas",
+    "components": [
+      "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler"
+    ]
+  },
+  {
+    "drawable": "flow_nova_prime",
+    "label": "Nova Launcher Prime",
+    "category": "Ferramentas",
+    "components": [
+      "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_pixlr",
+    "label": "Pixlr",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.pixlr.express/com.pixlr.express.ui.auth.AuthActivity"
+    ]
+  },
+  {
+    "drawable": "flow_wallpapers",
+    "label": "Planos de fundo",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.picker.CategoryPickerActivity"
+    ]
+  },
+  {
+    "drawable": "flow_moto_livewallpaper",
+    "label": "Planos de fundo interativos",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuTrampolineActivity"
+    ]
+  },
+  {
+    "drawable": "flow_plotpop",
+    "label": "PlotPop",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.plotpop.app.minirush/com.plotpop.app.minirush.dobor.bicel.ZEBindTask"
+    ]
+  },
+  {
+    "drawable": "flow_fm_radio",
+    "label": "Rádio FM",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.fmplayer/com.motorola.fmplayer.ChangeThemeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_snaptube",
+    "label": "Snaptube",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.snaptube.premium/com.snaptube.premium.activity.MainExploreAlias"
+    ]
+  },
+  {
+    "drawable": "flow_vivo",
+    "label": "Vivo",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "br.com.vivo/br.com.vivo.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_yoosee",
+    "label": "Yoosee",
+    "category": "Casa inteligente",
+    "components": [
+      "com.yoosee/com.jwkj.activity.LogoActivity"
+    ]
+  },
+  {
+    "drawable": "flow_yougov",
+    "label": "YouGov",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.yougov.mobile.online/com.yougov.main.presentation.MainActivity"
+    ]
+  },
+  {
+    "drawable": "flow_zedge",
+    "label": "Zedge",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "net.zedge.android/net.zedge.android.MainDefault"
+    ]
+  },
+  {
+    "drawable": "flow_swiftkey",
+    "label": "Microsoft SwiftKey",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.touchtype.swiftkey/com.touchtype.LauncherActivityIcon"
+    ]
+  },
+  {
+    "drawable": "flow_firefox",
+    "label": "Firefox",
+    "category": "Navegadores",
+    "components": [
+      "org.mozilla.firefox/org.mozilla.firefox.App",
+      "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "flow_brave",
+    "label": "Brave",
+    "category": "Navegadores",
+    "components": [
+      "com.brave.browser/com.google.android.apps.chrome.Main"
+    ]
+  },
+  {
+    "drawable": "flow_edge",
+    "label": "Microsoft Edge",
+    "category": "Navegadores",
+    "components": [
+      "com.microsoft.emmx/com.microsoft.ruby.Main"
+    ]
+  },
+  {
+    "drawable": "flow_opera",
+    "label": "Opera",
+    "category": "Navegadores",
+    "components": [
+      "com.opera.browser/com.opera.Opera"
+    ]
   }
 ]

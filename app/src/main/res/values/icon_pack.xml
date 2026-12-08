@@ -201,5 +201,45 @@
     <item>flow_copasa</item>
     <item>flow_poupatempo</item>
     <item>flow_enem</item>
+    <item>flow_accubattery</item>
+    <item>flow_moto_help</item>
+    <item>flow_moto_appbox</item>
+    <item>flow_bilibili</item>
+    <item>flow_business_suite</item>
+    <item>flow_devcheck</item>
+    <item>flow_dragons</item>
+    <item>flow_dreamina</item>
+    <item>flow_elevenlabs</item>
+    <item>flow_indeed</item>
+    <item>flow_flightaware</item>
+    <item>flow_freereels</item>
+    <item>flow_glint_reels</item>
+    <item>flow_goodshort</item>
+    <item>flow_hello_feed</item>
+    <item>flow_hello_you</item>
+    <item>flow_moto_games</item>
+    <item>flow_kwai_lite</item>
+    <item>flow_meta_ai</item>
+    <item>flow_moto</item>
+    <item>flow_moto_store</item>
+    <item>flow_muse</item>
+    <item>flow_netshort</item>
+    <item>flow_nova_launcher</item>
+    <item>flow_nova_prime</item>
+    <item>flow_pixlr</item>
+    <item>flow_wallpapers</item>
+    <item>flow_moto_livewallpaper</item>
+    <item>flow_plotpop</item>
+    <item>flow_fm_radio</item>
+    <item>flow_snaptube</item>
+    <item>flow_vivo</item>
+    <item>flow_yoosee</item>
+    <item>flow_yougov</item>
+    <item>flow_zedge</item>
+    <item>flow_swiftkey</item>
+    <item>flow_firefox</item>
+    <item>flow_brave</item>
+    <item>flow_edge</item>
+    <item>flow_opera</item>
   </string-array>
 </resources>

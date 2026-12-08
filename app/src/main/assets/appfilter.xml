@@ -19,10 +19,15 @@
   <item component="ComponentInfo{com.android.gallery3d/com.android.gallery3d.app.GalleryActivity}" drawable="flow_gallery" />
   <item component="ComponentInfo{com.android.browser/com.android.browser.BrowserActivity}" drawable="flow_browser" />
   <item component="ComponentInfo{com.android.email/com.android.email.activity.Welcome}" drawable="flow_email" />
+  <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" prefix="flow_calendar_day_" />
   <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" drawable="flow_calendar" />
+  <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.AllInOneActivity}" prefix="flow_calendar_day_" />
   <item component="ComponentInfo{com.android.calendar/com.android.calendar.AllInOneActivity}" drawable="flow_calendar" />
+  <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.LaunchActivity}" prefix="flow_calendar_day_" />
   <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.LaunchActivity}" drawable="flow_calendar" />
+  <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.LaunchActivity}" prefix="flow_calendar_day_" />
   <item component="ComponentInfo{com.android.calendar/com.android.calendar.LaunchActivity}" drawable="flow_calendar" />
+  <calendar component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.calendar.activity.MainActivity}" prefix="flow_calendar_day_" />
   <item component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.calendar.activity.MainActivity}" drawable="flow_calendar" />
   <item component="ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}" drawable="flow_clock" />
   <item component="ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}" drawable="flow_clock" />
@@ -149,11 +154,6 @@
   <item component="ComponentInfo{com.mercadopago.wallet/com.mercadopago.wallet.MainActivity}" drawable="flow_mercado_pago" />
   <item component="ComponentInfo{com.mercadopago.wallet/com.mercadopago.wallet.SplashActivity}" drawable="flow_mercado_pago" />
   <item component="ComponentInfo{com.mercadopago.wallet/com.mercadopago.wallet.SplashActivityAliasDefault}" drawable="flow_mercado_pago" />
-  <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" prefix="flow_calendar_day_" />
-  <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.AllInOneActivity}" prefix="flow_calendar_day_" />
-  <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.LaunchActivity}" prefix="flow_calendar_day_" />
-  <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.LaunchActivity}" prefix="flow_calendar_day_" />
-  <calendar component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.calendar.activity.MainActivity}" prefix="flow_calendar_day_" />
   <item component="ComponentInfo{br.com.intermedium/br.com.intermedium.MainActivity}" drawable="flow_inter" />
   <item component="ComponentInfo{br.com.intermedium/br.com.intermedium.ui.splash.SplashActivity}" drawable="flow_inter" />
   <item component="ComponentInfo{com.itau/com.itau.MainActivity}" drawable="flow_itau" />
@@ -174,6 +174,7 @@
   <item component="ComponentInfo{com.santander.app/com.santander.app.SplashActivity}" drawable="flow_santander" />
   <item component="ComponentInfo{com.picpay/com.picpay.MainActivity}" drawable="flow_picpay" />
   <item component="ComponentInfo{com.picpay/com.picpay.splash.SplashActivity}" drawable="flow_picpay" />
+  <item component="ComponentInfo{com.picpay/com.picpay.PicpayIconAlias}" drawable="flow_picpay" />
   <item component="ComponentInfo{br.com.uol.ps.myaccount/br.com.uol.ps.myaccount.MainActivity}" drawable="flow_pagbank" />
   <item component="ComponentInfo{br.com.uol.ps.myaccount/br.com.uol.ps.myaccount.ui.splash.SplashActivity}" drawable="flow_pagbank" />
   <item component="ComponentInfo{com.c6bank.app/com.c6bank.app.MainActivity}" drawable="flow_c6" />
@@ -253,6 +254,7 @@
   <item component="ComponentInfo{com.zzkko/com.zzkko.ui.MainActivity}" drawable="flow_shein" />
   <item component="ComponentInfo{com.einnovation.temu/com.einnovation.temu.MainActivity}" drawable="flow_temu" />
   <item component="ComponentInfo{com.luizalabs.mlapp/com.luizalabs.mlapp.activity.MainActivity}" drawable="flow_magalu" />
+  <item component="ComponentInfo{com.luizalabs.mlapp/com.luizalabs.mlapp.home.ui.MainActivity}" drawable="flow_magalu" />
   <item component="ComponentInfo{br.com.casasbahia/br.com.casasbahia.MainActivity}" drawable="flow_casas_bahia" />
   <item component="ComponentInfo{com.b2w.americanas/com.b2w.americanas.MainActivity}" drawable="flow_americanas" />
   <item component="ComponentInfo{br.com.carrefour/br.com.carrefour.MainActivity}" drawable="flow_carrefour" />
@@ -296,4 +298,45 @@
   <item component="ComponentInfo{br.gov.sinesp.cidadao.android/br.gov.sinesp.cidadao.android.MainActivity}" drawable="flow_sinesp" />
   <item component="ComponentInfo{br.gov.prodemge.projetosocialminas/br.gov.prodemge.projetosocialminas.MainActivity}" drawable="flow_mg_app" />
   <item component="ComponentInfo{br.com.serasaexperian.consumidor/br.com.serasaexperian.consumidor.MainActivity}" drawable="flow_serasa" />
+  <item component="ComponentInfo{com.digibites.accubattery/com.digibites.abatterysaver.BatterySaverActivity}" drawable="flow_accubattery" />
+  <item component="ComponentInfo{com.motorola.genie/com.motorola.genie.main.start.LaunchActivity}" drawable="flow_moto_help" />
+  <item component="ComponentInfo{com.motorola.brapps/com.motorola.brapps.ui.BrAppsActivityImpl}" drawable="flow_moto_appbox" />
+  <item component="ComponentInfo{com.bilibili.app.in/tv.danmaku.bili.MainActivityV2}" drawable="flow_bilibili" />
+  <item component="ComponentInfo{com.facebook.pages.app/com.facebook.pages.app.auth.PagesManagerLoginActivity}" drawable="flow_business_suite" />
+  <item component="ComponentInfo{flar2.devcheck/flar2.devcheck.MainActivity}" drawable="flow_devcheck" />
+  <item component="ComponentInfo{com.kabam.doamobile/com.kabam.doamobile.DoamActivity}" drawable="flow_dragons" />
+  <item component="ComponentInfo{com.lemon.dreamina/com.bytedance.dreamina.host.launch.MainActivity}" drawable="flow_dreamina" />
+  <item component="ComponentInfo{io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity}" drawable="flow_elevenlabs" />
+  <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity}" drawable="flow_indeed" />
+  <item component="ComponentInfo{com.flightaware.android.liveFlightTracker/com.flightaware.android.liveFlightTracker.splash.SplashActivity}" drawable="flow_flightaware" />
+  <item component="ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashActivity}" drawable="flow_freereels" />
+  <item component="ComponentInfo{com.glintreels.shortdrama/com.glintreels.shortdrama.feature.activity.LaunchActivity}" drawable="flow_glint_reels" />
+  <item component="ComponentInfo{com.newreading.goodreels/com.newreading.goodreels.ui.splash.SplashActivity}" drawable="flow_goodshort" />
+  <item component="ComponentInfo{com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloFeedActivity}" drawable="flow_hello_feed" />
+  <item component="ComponentInfo{com.motorola.ccc.notification/com.motorola.loyaltywebview.LoyaltyActivity}" drawable="flow_hello_you" />
+  <item component="ComponentInfo{com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.GameCenterActivity}" drawable="flow_moto_games" />
+  <item component="ComponentInfo{kwai.lite.video/com.yxcorp.gifshow.tiny.TinyLaunchActivity}" drawable="flow_kwai_lite" />
+  <item component="ComponentInfo{com.facebook.stella/com.facebook.wearable.companion.silverstone.main.view.SilverstoneMainActivity}" drawable="flow_meta_ai" />
+  <item component="ComponentInfo{com.motorola.moto/com.motorola.assist.ui.screens.MainActivity}" drawable="flow_moto" />
+  <item component="ComponentInfo{com.motorola.ccc.notification/com.motorola.engageapp.ui.MarketplaceActivity}" drawable="flow_moto_store" />
+  <item component="ComponentInfo{com.facebook.aura/com.facebook.aura.main.AuraMainActivity}" drawable="flow_muse" />
+  <item component="ComponentInfo{com.netshort.abroad/com.netshort.abroad.ui.login.SplashActivity}" drawable="flow_netshort" />
+  <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler}" drawable="flow_nova_launcher" />
+  <item component="ComponentInfo{com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity}" drawable="flow_nova_prime" />
+  <item component="ComponentInfo{com.pixlr.express/com.pixlr.express.ui.auth.AuthActivity}" drawable="flow_pixlr" />
+  <item component="ComponentInfo{com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.picker.CategoryPickerActivity}" drawable="flow_wallpapers" />
+  <item component="ComponentInfo{com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuTrampolineActivity}" drawable="flow_moto_livewallpaper" />
+  <item component="ComponentInfo{com.plotpop.app.minirush/com.plotpop.app.minirush.dobor.bicel.ZEBindTask}" drawable="flow_plotpop" />
+  <item component="ComponentInfo{com.motorola.fmplayer/com.motorola.fmplayer.ChangeThemeActivity}" drawable="flow_fm_radio" />
+  <item component="ComponentInfo{com.snaptube.premium/com.snaptube.premium.activity.MainExploreAlias}" drawable="flow_snaptube" />
+  <item component="ComponentInfo{br.com.vivo/br.com.vivo.MainActivity}" drawable="flow_vivo" />
+  <item component="ComponentInfo{com.yoosee/com.jwkj.activity.LogoActivity}" drawable="flow_yoosee" />
+  <item component="ComponentInfo{com.yougov.mobile.online/com.yougov.main.presentation.MainActivity}" drawable="flow_yougov" />
+  <item component="ComponentInfo{net.zedge.android/net.zedge.android.MainDefault}" drawable="flow_zedge" />
+  <item component="ComponentInfo{com.touchtype.swiftkey/com.touchtype.LauncherActivityIcon}" drawable="flow_swiftkey" />
+  <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.App}" drawable="flow_firefox" />
+  <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="flow_firefox" />
+  <item component="ComponentInfo{com.brave.browser/com.google.android.apps.chrome.Main}" drawable="flow_brave" />
+  <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.ruby.Main}" drawable="flow_edge" />
+  <item component="ComponentInfo{com.opera.browser/com.opera.Opera}" drawable="flow_opera" />
 </resources>

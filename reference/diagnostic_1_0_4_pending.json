@@ -1,0 +1,158 @@
+{
+  "source": "Diagnóstico local Uai Flow 1.0.4 informado pelo usuário",
+  "before": {
+    "exact": 78,
+    "package_only": 5,
+    "missing": 32
+  },
+  "pending": [
+    {
+      "component": "com.digibites.accubattery/com.digibites.abatterysaver.BatterySaverActivity",
+      "drawable": "flow_accubattery"
+    },
+    {
+      "component": "com.motorola.genie/com.motorola.genie.main.start.LaunchActivity",
+      "drawable": "flow_moto_help"
+    },
+    {
+      "component": "com.motorola.brapps/com.motorola.brapps.ui.BrAppsActivityImpl",
+      "drawable": "flow_moto_appbox"
+    },
+    {
+      "component": "com.bilibili.app.in/tv.danmaku.bili.MainActivityV2",
+      "drawable": "flow_bilibili"
+    },
+    {
+      "component": "com.facebook.pages.app/com.facebook.pages.app.auth.PagesManagerLoginActivity",
+      "drawable": "flow_business_suite"
+    },
+    {
+      "component": "flar2.devcheck/flar2.devcheck.MainActivity",
+      "drawable": "flow_devcheck"
+    },
+    {
+      "component": "com.kabam.doamobile/com.kabam.doamobile.DoamActivity",
+      "drawable": "flow_dragons"
+    },
+    {
+      "component": "com.lemon.dreamina/com.bytedance.dreamina.host.launch.MainActivity",
+      "drawable": "flow_dreamina"
+    },
+    {
+      "component": "io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity",
+      "drawable": "flow_elevenlabs"
+    },
+    {
+      "component": "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity",
+      "drawable": "flow_indeed"
+    },
+    {
+      "component": "com.flightaware.android.liveFlightTracker/com.flightaware.android.liveFlightTracker.splash.SplashActivity",
+      "drawable": "flow_flightaware"
+    },
+    {
+      "component": "com.freereels.app/com.dramawave.app.splash.SplashActivity",
+      "drawable": "flow_freereels"
+    },
+    {
+      "component": "com.glintreels.shortdrama/com.glintreels.shortdrama.feature.activity.LaunchActivity",
+      "drawable": "flow_glint_reels"
+    },
+    {
+      "component": "com.newreading.goodreels/com.newreading.goodreels.ui.splash.SplashActivity",
+      "drawable": "flow_goodshort"
+    },
+    {
+      "component": "com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloFeedActivity",
+      "drawable": "flow_hello_feed"
+    },
+    {
+      "component": "com.motorola.ccc.notification/com.motorola.loyaltywebview.LoyaltyActivity",
+      "drawable": "flow_hello_you"
+    },
+    {
+      "component": "com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.GameCenterActivity",
+      "drawable": "flow_moto_games"
+    },
+    {
+      "component": "kwai.lite.video/com.yxcorp.gifshow.tiny.TinyLaunchActivity",
+      "drawable": "flow_kwai_lite"
+    },
+    {
+      "component": "com.luizalabs.mlapp/com.luizalabs.mlapp.home.ui.MainActivity",
+      "drawable": "flow_magalu"
+    },
+    {
+      "component": "com.facebook.stella/com.facebook.wearable.companion.silverstone.main.view.SilverstoneMainActivity",
+      "drawable": "flow_meta_ai"
+    },
+    {
+      "component": "com.motorola.moto/com.motorola.assist.ui.screens.MainActivity",
+      "drawable": "flow_moto"
+    },
+    {
+      "component": "com.motorola.ccc.notification/com.motorola.engageapp.ui.MarketplaceActivity",
+      "drawable": "flow_moto_store"
+    },
+    {
+      "component": "com.facebook.aura/com.facebook.aura.main.AuraMainActivity",
+      "drawable": "flow_muse"
+    },
+    {
+      "component": "com.netshort.abroad/com.netshort.abroad.ui.login.SplashActivity",
+      "drawable": "flow_netshort"
+    },
+    {
+      "component": "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler",
+      "drawable": "flow_nova_launcher"
+    },
+    {
+      "component": "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity",
+      "drawable": "flow_nova_prime"
+    },
+    {
+      "component": "com.picpay/com.picpay.PicpayIconAlias",
+      "drawable": "flow_picpay"
+    },
+    {
+      "component": "com.pixlr.express/com.pixlr.express.ui.auth.AuthActivity",
+      "drawable": "flow_pixlr"
+    },
+    {
+      "component": "com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.picker.CategoryPickerActivity",
+      "drawable": "flow_wallpapers"
+    },
+    {
+      "component": "com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuTrampolineActivity",
+      "drawable": "flow_moto_livewallpaper"
+    },
+    {
+      "component": "com.plotpop.app.minirush/com.plotpop.app.minirush.dobor.bicel.ZEBindTask",
+      "drawable": "flow_plotpop"
+    },
+    {
+      "component": "com.motorola.fmplayer/com.motorola.fmplayer.ChangeThemeActivity",
+      "drawable": "flow_fm_radio"
+    },
+    {
+      "component": "com.snaptube.premium/com.snaptube.premium.activity.MainExploreAlias",
+      "drawable": "flow_snaptube"
+    },
+    {
+      "component": "br.com.vivo/br.com.vivo.MainActivity",
+      "drawable": "flow_vivo"
+    },
+    {
+      "component": "com.yoosee/com.jwkj.activity.LogoActivity",
+      "drawable": "flow_yoosee"
+    },
+    {
+      "component": "com.yougov.mobile.online/com.yougov.main.presentation.MainActivity",
+      "drawable": "flow_yougov"
+    },
+    {
+      "component": "net.zedge.android/net.zedge.android.MainDefault",
+      "drawable": "flow_zedge"
+    }
+  ]
+}

@@ -74,3 +74,11 @@ assert 'UaiFlow-' in (root_dir/'scripts/publish-release.sh').read_text()
 assert 'Uai Flow' in (base/'AndroidManifest.xml').read_text()
 assert all(e['drawable'].startswith('flow_') for e in entries)
 print('Identidade, recursos, pacote e nomes de release independentes do Glass.')
+
+# Regressão: componentes reais fornecidos pelo usuário no diagnóstico 1.0.4.
+fixture=json.loads((root_dir/'reference/diagnostic_1_0_4_pending.json').read_text())
+component_map={c:e['drawable'] for e in entries for c in e['components']}
+assert len(fixture['pending'])==37
+assert all(component_map.get(x['component'])==x['drawable'] for x in fixture['pending'])
+assert len({x['component'] for x in fixture['pending']})==37
+print('37/37 componentes pendentes do diagnóstico associados exatamente.')

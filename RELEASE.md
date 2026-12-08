@@ -10,6 +10,6 @@ Em Settings → Secrets and variables → Actions, configure:
 
 Use a chave exclusiva do Flow já gerada e cadastrada. Não gere uma nova chave para atualizar uma instalação existente. Se os secrets estiverem ausentes, a assinatura e a publicação falharão; não há fallback debug. Não é necessário token adicional.
 
-Gerar APK e Gerar Release usam o mesmo caminho de assinatura, publicando na branch padrão `UaiFlow-1.0.4.apk` e `update.json` na release v1.0.4. O aplicativo usa `releases/latest/download/update.json` e valida pacote, versão, tamanho, hash e assinatura antes de instalar. Os relatórios Lint podem ser exportados como artifacts, mas o APK não é duplicado.
+Gerar APK e Gerar Release usam o mesmo caminho de assinatura, publicando na branch padrão `UaiFlow-1.0.5.apk` e `update.json` na release v1.0.5. O aplicativo usa `releases/latest/download/update.json` e valida pacote, versão, tamanho, hash e assinatura antes de instalar. Os relatórios Lint podem ser exportados como artifacts, mas o APK não é duplicado.
 
 Build real e publicação ainda pendentes; verifique as etapas de CI antes de distribuir.

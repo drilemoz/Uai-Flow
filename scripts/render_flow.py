@@ -54,6 +54,19 @@ def design(key):
  if key=='calculator':
   return BLACK,rect(27,23,74,24,6,'#858b94')+''.join(circle(x,y,10,'#f3a74a' if x==88 else '#b5bdc6') for y in [61,87,110] for x in [40,64,88])
  if key=='uai_flow':return ('#8edcd4','#2188d5'),path('M24 74 C48 25 76 23 105 40 C79 38 60 57 51 84 C42 102 26 99 24 74Z','url(#paper)')+path('M23 84 C48 91 68 71 82 53 C99 35 110 44 105 64 C95 93 57 108 23 84Z','#a3f1df')
+ # Dedicated pictograms for components supplied by the local diagnostic.
+ if key=='bilibili':return ('#ff90bd','#ed5394'),stroke('M43 27 L54 38 M85 27 L74 38',WHITE,5)+rect(25,38,78,57,12,WHITE)+rect(31,44,66,45,8,'#e85599')+stroke('M44 61 L54 57 M74 57 L84 61 M58 77 Q64 83 70 77',WHITE,4)
+ if key=='business_suite':return LIGHT,stroke('M64 30 C43 30 28 47 29 66 C30 92 51 102 69 96 C94 87 103 69 94 49 C87 34 74 31 64 42 L40 75','#1666df',16)+stroke('M46 49 L77 83','#02b8db',13)
+ if key=='dragons':return ('#5b374e','#241d2c'),path('M19 92 L34 53 L52 58 L44 33 L72 44 L91 22 L92 45 L109 52 L98 70 L77 72 L86 90 L61 104 L42 92Z','#ffc56e')+path('M34 53 L56 78 L42 92 L19 92Z','#de793c')+path('M75 53 L91 49 L82 61Z','#292333')
+ if key=='elevenlabs':return LIGHT,rect(43,30,12,68,3,'#16181a')+rect(73,30,12,68,3,'#16181a')
+ if key=='flightaware':return ('#358de0','#145aab'),circle(64,64,40,'#1b6ec2')+stroke('M28 64 H100 M64 24 V104 M36 39 Q64 52 92 39 M36 89 Q64 76 92 89', '#77b9f2',2)+path('M55 21 Q64 16 68 25 L71 48 L105 67 V75 L71 66 L70 87 L82 96 V102 L64 96 L46 102 V96 L58 87 L57 66 L23 75 V67 L55 48Z',WHITE)
+ if key=='kwai_lite':return ORANGE,rect(26,53,59,42,10,WHITE)+circle(40,43,14,WHITE)+circle(70,39,17,WHITE)+circle(40,43,6,'#f8793b')+circle(70,39,7,'#f8793b')+path('M85 64 L104 53 V93 L85 81Z',WHITE)+path('M51 62 L51 85 L70 73Z','#ff9a4e')+rect(76,86,35,16,7,'#ffffff')+text('LITE',93,98,9,'#d66b28',700)
+ if key=='meta_ai':return LIGHT,''.join(stroke(d,c,12) for d,c in [('M64 29 A35 35 0 0 1 99 64','#1676f1'),('M99 64 A35 35 0 0 1 64 99','#8767f5'),('M64 99 A35 35 0 0 1 29 64','#ad55eb'),('M29 64 A35 35 0 0 1 64 29','#20b7e8')])
+ if key in ('nova_launcher','nova_prime'):
+  mark=path('M64 19 L104 43 V85 L64 109 L24 85 V43Z','#ffffff')+path('M64 33 L91 49 V79 L64 95 L37 79 V49Z','#33465e')+path('M48 81 V47 L80 81 V47', 'none')+stroke('M48 81 V47 L80 81 V47','#ffffff',8)
+  if key=='nova_prime':mark+=circle(98,96,17,'#f5b932')+path('M98 83 L102 91 L111 92 L105 99 L106 108 L98 104 L90 108 L91 99 L85 92 L94 91Z','#ffffff')
+  return ('#f79a62','#d94b3f') if key=='nova_launcher' else ('#ffdb75','#e59731'),mark
+ if key=='yoosee':return SKY,rect(23,33,82,62,16,WHITE)+circle(64,64,25,'#447cbd')+circle(64,64,19,'url(#lens)')+circle(58,58,7,'#79c3f2')+circle(91,45,4,'#43c67a')
  return inherited(key)
 
 def render(name):
